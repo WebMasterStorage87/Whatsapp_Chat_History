@@ -177,27 +177,44 @@ def open_chat_by_name(name):
     screenshot("failed_open_chat.png")
     raise RuntimeError("Could not open the requested chat.")
 def get_all_contacts():
-    """Get chat names from WhatsApp's main chat list."""
+    """Get WhatsApp chat names from today's chats (with AM/PM time)."""
     print("[*] Retrieving chat contacts…")
-    # Dump UI XML
     xml = uiautomator_dump()
-    with open('window_dump.xml', 'w') as xml_file:
+    with open('window_dump.xml', 'w', encoding='utf-8') as xml_file:
         xml_file.write(xml)
 
     contacts = []
     try:
         tree = ET.fromstring(xml)
-        for node in tree.iter():
-            node_text = node.attrib.get("text", "").strip()
-            res_id = node.attrib.get("resource-id", "")
-            # WhatsApp chat name field
-            # Check if the right-side text contains time format (with AM/PM)
-            time_text = node.attrib.get("content-desc", "")
-            if res_id.endswith("conversations_row_contact_name") and node_text and ("AM" in time_text or "PM" in time_text):
-                contacts.append(node_text)
+
+        for header in tree.iter():
+            if header.attrib.get("resource-id", "").endswith("conversations_row_header"):
+                contact_name = None
+                chat_time = None
+
+                # Look through children
+                for child in header.iter():
+                    rid = child.attrib.get("resource-id", "")
+                    text = child.attrib.get("text", "").strip()
+
+                    if rid.endswith("conversations_row_contact_name"):
+                        contact_name = text
+                    elif rid.endswith("conversations_row_date"):
+                        chat_time = text
+
+                # Debugging
+                print(f"[DEBUG] Found -> Name: {contact_name}, Time: {chat_time}")
+
+                # Match today's AM/PM time
+                if chat_time and re.match(r'^\d{1,2}:\d{2}\s*[AP]M$', chat_time.replace("\u202f", " ")):
+                    if contact_name:
+                        contacts.append(contact_name)
+
     except ET.ParseError:
         print("Failed to parse the UI dump.")
-    print(f"[✓] Found {len(contacts)} chats in history with today's chats.")
+    
+    print(f"\n[✓] Found {len(contacts)} chats from today.")
+    print(f"[DEBUG] Contacts collected: {contacts}")
     return contacts
 
 
@@ -207,8 +224,8 @@ def adb_swipe(x1, y1, x2, y2, duration=300):
     cmd = f"{ADB_PATH} shell input swipe {x1} {y1} {x2} {y2} {duration}"
     subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 
-def get_full_chat_list():
-    """Get all unique chat names from WhatsApp's main chat list."""
+def get_full_list_contacts():
+    """Get WhatsApp chat names from today's chats (with AM/PM time)."""
     print("[*] Retrieving chat contacts…")
 
     contacts = set()
@@ -217,35 +234,52 @@ def get_full_chat_list():
     while True:
         # Dump UI XML
         xml = uiautomator_dump()
-        
+
         try:
             tree = ET.fromstring(xml)
-            for node in tree.iter():
-                node_text = node.attrib.get("text", "").strip()
-                res_id = node.attrib.get("resource-id", "")
+            for header in tree.iter():
+                # Look for the full chat row
+                if header.attrib.get("resource-id", "").endswith("conversations_row_header"):
+                    contact_name = None
+                    chat_time = None
 
-                # WhatsApp chat name field
-                if res_id.endswith("conversations_row_contact_name") and node_text:
-                    contacts.add(node_text)
+                    # Scan child nodes
+                    for child in header.iter():
+                        rid = child.attrib.get("resource-id", "")
+                        text = child.attrib.get("text", "").strip()
+
+                        if rid.endswith("conversations_row_contact_name"):
+                            contact_name = text
+                        elif rid.endswith("conversations_row_date"):
+                            chat_time = text
+
+                    # Debug output for each chat row
+                    print(f"[DEBUG] Name: {contact_name}, Time: {chat_time}")
+
+                    # Match only today's AM/PM time format
+                    if chat_time and re.match(r'^\d{1,2}:\d{2}\s*[AP]M$', chat_time.replace("\u202f", " ")):
+                        if contact_name:
+                            contacts.add(contact_name)
 
         except ET.ParseError as e:
             print("Failed to parse the UI dump.")
-            with open("error_log.txt", "a") as log_file:
+            with open("error_log.txt", "a", encoding='utf-8') as log_file:
                 log_file.write(f"XML Parse Error: {e}\n")
-            break  # Break out of the loop on parsing error
+            break  # Stop on parsing error
 
-        # Check if new contacts were found
+        # Check if new contacts were added
         if len(contacts) == seen_count:
-            break  # Exit if no new contacts are found
+            break  # Exit loop if no new contacts found
 
         seen_count = len(contacts)
 
         # Scroll down to load more chats
-        adb_swipe(400, 800, 400, 300, duration=300)  # Adjust x1, y1, x2, y2 as necessary
-        time.sleep(1)  # Wait for the UI to load
+        adb_swipe(400, 800, 400, 300, duration=300)  # Adjust coords
+        time.sleep(1)  # Allow UI to refresh
 
-    print(f"[✓] Found {len(contacts)} unique chats in history.")
+    print(f"\n[✓] Found {len(contacts)} chats from today.")
     return list(contacts)
+
 
 def log(message):
     """Log message to both console and a debug file."""
@@ -465,7 +499,7 @@ def main():
     connect_device()
     launch_whatsapp()
     
-    contacts = get_all_contacts()  # Get all contacts
+    contacts = get_full_list_contacts()  # Get all contacts
     for contact in contacts:
         export_chat_without_media(contact)
         close_whatsapp()
