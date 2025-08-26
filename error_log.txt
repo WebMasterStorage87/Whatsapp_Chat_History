@@ -1,0 +1,45 @@
+
+Error opening chat for Imadeldin Ahmed: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+Error opening chat for +1 (469) 901-0575: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+Error exporting chat for Rofayl Saadat: Could not find 'Export chat' menu.
+Error opening chat for +1 (858) 241-1222: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+Error opening chat for +1 (240) 731-5766: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+Error opening chat for +1 (858) 241-1222: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+Error opening chat for +1 (469) 901-0575: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+Error opening chat for +1 (240) 731-5766: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+Error opening chat for Bharath vadde: Command failed (4294967295): "D:\E-Driver\Tool\LDPlayer-1\LDPlayer\adb.exe" shell input tap 185 602
+error: more than one device and emulator
+
+Error opening chat for Billy klein: Command failed (4294967295): "D:\E-Driver\Tool\LDPlayer-1\LDPlayer\adb.exe" shell input tap 159 488
+error: more than one device and emulator
+
+Error opening chat for +971 55 567 4565: Command failed (4294967295): "D:\E-Driver\Tool\LDPlayer-1\LDPlayer\adb.exe" shell input tap 207 374
+error: more than one device and emulator
+
+Error opening chat for Jamie: Command failed (4294967295): "D:\E-Driver\Tool\LDPlayer-1\LDPlayer\adb.exe" shell input tap 141 260
+error: more than one device and emulator
+
+Error opening chat for Billy klein: Command failed (4294967295): "D:\E-Driver\Tool\LDPlayer-1\LDPlayer\adb.exe" shell input tap 159 488
+error: device not found
+
+Error opening chat for Bharath vadde: Command failed (4294967295): "D:\E-Driver\Tool\LDPlayer-1\LDPlayer\adb.exe" shell input tap 185 602
+error: device not found
+
+Error opening chat for +1 (469) 901-0575: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+Error opening chat for Davide: Command failed (4294967295): "D:\E-Driver\Tool\LDPlayer-1\LDPlayer\adb.exe" shell input tap 145 374
+error: more than one device and emulator
+
+Error opening chat for +61 417 383 605: Command failed (4294967295): "D:\E-Driver\Tool\LDPlayer-1\LDPlayer\adb.exe" shell input tap 200 826
+error: more than one device and emulator
+
+Error opening chat for Bharath vadde: Command failed (4294967295): "D:\E-Driver\Tool\LDPlayer-1\LDPlayer\adb.exe" shell input tap 185 716
+error: device not found
+
+Error opening chat for Davide: Command failed (4294967295): "D:\E-Driver\Tool\LDPlayer-1\LDPlayer\adb.exe" shell input tap 145 374
+error: device not found
+
+Error opening chat for +1 (469) 901-0575: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+Error opening chat for +1 (858) 241-1222: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+Error opening chat for Rofayl Saadat: Could not open the requested chat.
+Error exporting chat for Jamie: Could not find 'Export chat' menu.
+Error exporting chat for Jamie: Could not find 'Export chat' menu.

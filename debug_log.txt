@@ -1,0 +1,3567 @@
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Searching for the LAST date divider...
+[Debug] XML dump obtained.
+[Debug] Found 0 dividers in current view.
+[Debug] No dividers visible. Scrolling up again.
+[Debug] XML dump obtained.
+[Debug] Found 0 dividers in current view.
+[Debug] No dividers visible. Scrolling up again.
+[Debug] XML dump obtained.
+[Debug] Found 0 dividers in current view.
+[Debug] No dividers visible. Scrolling up again.
+[Debug] XML dump obtained.
+[Debug] Found 0 dividers in current view.
+[Debug] No dividers visible. Scrolling up again.
+[Debug] XML dump obtained.
+[Debug] Found 0 dividers in current view.
+[Debug] No dividers visible. Scrolling up again.
+[Debug] XML dump obtained.
+[Debug] Found 0 dividers in current view.
+[Debug] No dividers visible. Scrolling up again.
+[Debug] XML dump obtained.
+[Debug] Found 0 dividers in current view.
+[Debug] No dividers visible. Scrolling up again.
+[Debug] XML dump obtained.
+[Debug] Found 1 dividers in current view.
+[Debug] Divider found: Today
+[Debug] Scrolled up to find more dividers.
+[Debug] Divider count before: 1, after: 0
+[Debug] No new dividers found. Likely reached top.
+[Debug] Last date divider found: Today
+[Phase 2] Scrolling down to collect messages after 'Today' divider...
+[Debug] XML dump obtained (downward scroll).
+[Debug] Found 8 conversation rows in view.
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✖] No messages from today found for Jamie.
+[*] Exporting chat for: Davide
+[OK] Chat opened for: Davide
+[Phase 1] Searching for the LAST date divider...
+[Debug] XML dump obtained.
+[Debug] Found 5 dividers in current view.
+[Debug] Divider found: August 1, 2025
+[Debug] Divider found: August 5, 2025
+[Debug] Divider found: August 16, 2025
+[Debug] Divider found: Saturday
+[Debug] Divider found: Today
+[Debug] Scrolled up to find more dividers.
+[Debug] Divider count before: 5, after: 3
+[Debug] XML dump obtained.
+[Debug] Found 3 dividers in current view.
+[Debug] Divider found: July 25, 2025
+[Debug] Divider found: July 29, 2025
+[Debug] Divider found: July 30, 2025
+[Debug] Scrolled up to find more dividers.
+[Debug] Divider count before: 8, after: 3
+[Debug] XML dump obtained.
+[Debug] Found 3 dividers in current view.
+[Debug] Divider found: July 20, 2025
+[Debug] Divider found: July 21, 2025
+[Debug] Divider found: July 22, 2025
+[Debug] Scrolled up to find more dividers.
+[Debug] Divider count before: 11, after: 2
+[Debug] XML dump obtained.
+[Debug] Found 2 dividers in current view.
+[Debug] Divider found: June 25, 2025
+[Debug] Divider found: July 3, 2025
+[Debug] Scrolled up to find more dividers.
+[Debug] Divider count before: 13, after: 2
+[Debug] XML dump obtained.
+[Debug] Found 2 dividers in current view.
+[Debug] Divider found: June 23, 2025
+[Debug] Divider found: June 24, 2025
+[Debug] Scrolled up to find more dividers.
+[Debug] Divider count before: 15, after: 1
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Searching for 'Today' divider...
+[Debug] Found 0 dividers in view.
+[Debug] No new dividers found. Likely reached top.
+[✖] No 'Today' messages for Jamie. Skipping.
+[*] Exporting chat for: Davide
+[OK] Chat opened for: Davide
+[Phase 1] Searching for 'Today' divider...
+[Debug] Found 5 dividers in view.
+[Debug] Divider found: August 1, 2025
+[Debug] Divider found: August 5, 2025
+[Debug] Divider found: August 16, 2025
+[Debug] Divider found: Saturday
+[Debug] Divider found: Today
+[Debug] 'Today' divider found. No need to scroll further up.
+[Phase 2] Collecting messages after 'Today' divider...
+[Debug] Found 2 message rows in view.
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages found after scroll. Likely reached bottom.
+[✖] No messages from today found for Davide.
+[*] Exporting chat for: Bharath vadde
+[OK] Chat opened for: Bharath vadde
+[Phase 1] Searching for 'Today' divider...
+[Debug] Found 0 dividers in view.
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: Yesterday
+[Debug] No new dividers found. Likely reached top.
+[✖] No 'Today' messages for Bharath vadde. Skipping.
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Phase 1] Searching for 'Today' divider...
+[Debug] Found 2 dividers in view.
+[Debug] Divider found: Saturday
+[Debug] Divider found: Yesterday
+[Debug] No new dividers found. Likely reached top.
+[✖] No 'Today' messages for +971 55 567 4565. Skipping.
+[*] Exporting chat for: Billy klein
+[OK] Chat opened for: Billy klein
+[Phase 1] Searching for 'Today' divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: Saturday
+[Debug] No new dividers found. Likely reached top.
+[✖] No 'Today' messages for Billy klein. Skipping.
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Searching for 'Today' divider...
+[Debug] Found 0 dividers in view.
+[Debug] No dividers found. Empty scroll count: 1
+[Debug] No new dividers after scroll. Likely top.
+[✖] No 'Today' messages for Jamie. Skipping.
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Scrolling up to find the FIRST date divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 1 dividers in view.
+[Debug] First visible divider: Today
+[Phase 2] Collecting messages from 'Today' divider downward...
+[Debug] Found 4 message rows in view.
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✖] No messages from today found for Jamie.
+[*] Exporting chat for: Davide
+[OK] Chat opened for: Davide
+[Phase 1] Scrolling up to find the FIRST date divider...
+[Debug] Found 5 dividers in view.
+[Debug] First visible divider: August 1, 2025
+[✖] First divider is not 'Today' (August 1, 2025). Skipping chat.
+[*] Exporting chat for: Bharath vadde
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Phase 1] Scrolling up to find the FIRST date divider...
+[Debug] Found 3 dividers in view.
+[Debug] First visible divider: Saturday
+[✖] First divider is not 'Today' (Saturday). Skipping chat.
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Scrolling up to find the FIRST date divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 1 dividers in view.
+[Debug] First visible divider: Today
+[Phase 2] Collecting messages from 'Today' divider downward...
+[Debug] Found 5 message rows in view.
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✖] No messages from today found for Jamie.
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 3 dividers in view.
+[Debug] Bottom-most visible divider: Today
+[Phase 2] Collecting messages from 'Today' divider downward...
+[Debug] Found 6 message rows in view.
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✖] No messages from today found for +971 55 567 4565.
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 1 dividers in view.
+[Debug] Bottom-most visible divider: Today
+[Phase 2] Collecting messages from 'Today' divider downward...
+[Debug] Found 4 message rows in view.
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✖] No messages from today found for Jamie.
+[*] Exporting chat for: Davide
+[OK] Chat opened for: Davide
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 3 dividers in view.
+[Debug] Bottom-most visible divider: Today
+[Phase 2] Collecting messages after 'Today' divider...
+[Debug] 'Today' divider visible in current view. Start collecting messages.
+[Debug] Found 6 message rows in view.
+msg_text parsed: anyway, when you have time, reply me.
+msg_time parsed: 6:14 PM
+[Collected] [6:14 PM] anyway, when you have time, reply me.
+msg_text parsed: hello good morning
+msg_time parsed: 8:08 AM
+[Collected] [8:08 AM] hello good morning
+msg_text parsed: what are the updates/
+msg_time parsed: 8:08 AM
+[Collected] [8:08 AM] what are the updates/
+msg_text parsed: hello
+msg_time parsed: 12:33 PM
+[Collected] [12:33 PM] hello
+msg_text parsed: I almost finished two tasks and can send you video file within this evening or tomorrow morning at least.
+msg_time parsed: 12:36 PM
+[Collected] [12:36 PM] I almost finished two tasks and can send you video file within this evening or tomorrow morning at least.
+msg_text parsed: Ok
+msg_time parsed: 1:35 PM
+[Collected] [1:35 PM] Ok
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✓] Saved chat history to C:\whatsapp_exports\+971 55 567 4565_chat_history.txt
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 1 dividers in view.
+[Debug] Bottom-most visible divider: Today
+[Phase 2] Collecting messages after 'Today' divider...
+[Debug] 'Today' divider visible in current view. Start collecting messages.
+[Debug] Found 5 message rows in view.
+msg_text parsed: hello.
+msg_time parsed: 1:46 AM
+[Collected] [1:46 AM] hello.
+msg_text parsed: Good morning.
+msg_time parsed: 1:46 AM
+[Collected] [1:46 AM] Good morning.
+msg_text parsed: Your pc is turned of fnow.
+msg_time parsed: 1:47 AM
+[Collected] [1:47 AM] Your pc is turned of fnow.
+msg_text parsed: Lets use RustDesk
+msg_time parsed: 2:22 AM
+[Collected] [2:22 AM] Lets use RustDesk
+msg_text parsed: Wait
+msg_time parsed: 3:32 AM
+[Collected] [3:32 AM] Wait
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✓] Saved chat history to C:\whatsapp_exports\Jamie_chat_history.txt
+[*] Exporting chat for: Davide
+[OK] Chat opened for: Davide
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 5 dividers in view.
+[Debug] Bottom-most visible divider: Today
+[Phase 2] Collecting messages after 'Today' divider...
+[Debug] 'Today' divider visible in current view. Start collecting messages.
+[Debug] Found 2 message rows in view.
+msg_text parsed: 0x930370374BB7361FFB9e4C4e7EF61524e1dEF5ed
+msg_time parsed: 6:17 PM
+[Collected] [6:17 PM] 0x930370374BB7361FFB9e4C4e7EF61524e1dEF5ed
+msg_text parsed: hi
+msg_time parsed: 10:58 AM
+[Collected] [10:58 AM] hi
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✓] Saved chat history to C:\whatsapp_exports\Davide_chat_history.txt
+[*] Exporting chat for: Bharath vadde
+[OK] Chat opened for: Bharath vadde
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 1 dividers in view.
+[Debug] Bottom-most visible divider: Yesterday
+[✖] First divider is not 'Today' (Yesterday). Skipping chat.
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 3 dividers in view.
+[Debug] Bottom-most visible divider: Today
+[Phase 2] Collecting messages after 'Today' divider...
+[Debug] Scrolled down to load more messages.
+[Debug] 'Today' divider visible in current view. Start collecting messages.
+[Debug] Found 7 message rows in view.
+msg_text parsed: None
+msg_time parsed: None
+Direction: received
+msg_text parsed: anyway, when you have time, reply me.
+msg_time parsed: 6:14 PM
+Direction: received
+[Collected] [6:14 PM] (received) anyway, when you have time, reply me.
+msg_text parsed: hello good morning
+msg_time parsed: 8:08 AM
+Direction: received
+[Collected] [8:08 AM] (received) hello good morning
+msg_text parsed: what are the updates/
+msg_time parsed: 8:08 AM
+Direction: received
+[Collected] [8:08 AM] (received) what are the updates/
+msg_text parsed: hello
+msg_time parsed: 12:33 PM
+Direction: sent
+[Collected] [12:33 PM] (sent) hello
+msg_text parsed: I almost finished two tasks and can send you video file within this evening or tomorrow morning at least.
+msg_time parsed: 12:36 PM
+Direction: received
+[Collected] [12:36 PM] (received) I almost finished two tasks and can send you video file within this evening or tomorrow morning at least.
+msg_text parsed: Ok
+msg_time parsed: 1:35 PM
+Direction: received
+[Collected] [1:35 PM] (received) Ok
+[Debug] Scrolled down to load more messages.
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\+971 55 567 4565_chat_history.txt
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 1 dividers in view.
+[Debug] Bottom-most visible divider: Today
+[Phase 2] Collecting messages after 'Today' divider...
+[Debug] Scrolled down to load more messages.
+[Debug] Found 9 message rows in view.
+[Debug] No new messages after scroll. Reached bottom.
+[✓] Saved chat history to C:\whatsapp_exports\Jamie_chat_history.txt
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 3 dividers in view.
+[Debug] Bottom-most visible divider: Today
+[Phase 2] Collecting messages after 'Today' divider...
+[Debug] Scrolled down to load more messages.
+[Debug] 'Today' divider visible in current view. Start collecting messages.
+[Debug] Found 7 message rows in view.
+msg_text parsed: None
+msg_time parsed: None
+Direction: received
+msg_text parsed: anyway, when you have time, reply me.
+msg_time parsed: 6:14 PM
+Direction: received
+[Collected] [6:14 PM] (received) anyway, when you have time, reply me.
+msg_text parsed: hello good morning
+msg_time parsed: 8:08 AM
+Direction: received
+[Collected] [8:08 AM] (received) hello good morning
+msg_text parsed: what are the updates/
+msg_time parsed: 8:08 AM
+Direction: received
+[Collected] [8:08 AM] (received) what are the updates/
+msg_text parsed: hello
+msg_time parsed: 12:33 PM
+Direction: sent
+[Collected] [12:33 PM] (sent) hello
+msg_text parsed: I almost finished two tasks and can send you video file within this evening or tomorrow morning at least.
+msg_time parsed: 12:36 PM
+Direction: received
+[Collected] [12:36 PM] (received) I almost finished two tasks and can send you video file within this evening or tomorrow morning at least.
+msg_text parsed: Ok
+msg_time parsed: 1:35 PM
+Direction: received
+[Collected] [1:35 PM] (received) Ok
+[Debug] Scrolled down to load more messages.
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\+971 55 567 4565_chat_history.txt
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 1 dividers in view.
+[Debug] Bottom-most visible divider: Today
+[Phase 2] Collecting messages after 'Today' divider...
+[Debug] Scrolled down to load more messages.
+[Debug] Found 9 message rows in view.
+[Debug] No new messages after scroll. Reached bottom.
+[✓] Saved chat history to C:\whatsapp_exports\Jamie_chat_history.txt
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 3 dividers in view.
+[Debug] Last divider on screen: Today
+[Phase 2] Collecting messages under 'Today' divider...
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✓] Saved chat history to C:\whatsapp_exports\+971 55 567 4565_chat_history.txt
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 1 dividers in view.
+[Debug] Last divider on screen: Today
+[Phase 2] Collecting messages under 'Today' divider...
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✓] Saved chat history to C:\whatsapp_exports\Jamie_chat_history.txt
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 3 dividers in view.
+[Debug] Last divider on screen: Today
+[Phase 2] Collecting messages under 'Today' divider...
+[Debug] Today divider Y position: 0
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✓] Saved chat history to C:\whatsapp_exports\+971 55 567 4565_chat_history.txt
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 1 dividers in view.
+[Debug] Last divider on screen: Today
+[Phase 2] Collecting messages under 'Today' divider...
+[Debug] Today divider Y position: 0
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✓] Saved chat history to C:\whatsapp_exports\Jamie_chat_history.txt
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 3 dividers in view.
+[Debug] Last divider on screen: Today
+[Phase 2] Collecting messages under 'Today' divider...
+[Debug] No 'Today' divider on screen yet. Scroll down to find it.
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\+971 55 567 4565_chat_history.txt
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Scrolling up to find the FIRST (bottom-most) divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for first divider...
+[Debug] Found 1 dividers in view.
+[Debug] Last divider on screen: Today
+[Phase 2] Collecting messages under 'Today' divider...
+[Debug] No 'Today' divider on screen yet. Scroll down to find it.
+[Debug] No 'Today' divider on screen yet. Scroll down to find it.
+[Debug] No 'Today' divider on screen yet. Scroll down to find it.
+[Debug] No 'Today' divider on screen yet. Scroll down to find it.
+[Debug] No 'Today' divider on screen yet. Scroll down to find it.
+[Debug] No 'Today' divider on screen yet. Scroll down to find it.
+[Debug] No 'Today' divider on screen yet. Scroll down to find it.
+[Debug] No 'Today' divider on screen yet. Scroll down to find it.
+[Debug] No 'Today' divider on screen yet. Scroll down to find it.
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\Jamie_chat_history.txt
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Phase 1] Scrolling up to find the first Today divider...
+[Debug] Found 3 dividers in view.
+[Debug] Today divider found! Collecting this screen's messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 7 message rows in view.
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✓] Saved chat history to C:\whatsapp_exports\+971 55 567 4565_chat_history.txt
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Scrolling up to find the first Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Today divider found! Collecting this screen's messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 4 message rows in view.
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✓] Saved chat history to C:\whatsapp_exports\Jamie_chat_history.txt
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Phase 1] Scrolling up to find the first Today divider...
+[Debug] Found 3 dividers in view.
+[Debug] Today divider found! Collecting this screen's messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 7 message rows in view.
+[Debug] Scrolled down to load more messages.
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Phase 1] Scrolling up to find the first Today divider...
+[Debug] Found 3 dividers in view.
+[Debug] Today divider found! Collecting this screen's messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 7 message rows in view.
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✓] Saved chat history to C:\whatsapp_exports\+971 55 567 4565_chat_history.txt
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Scrolling up to find the first Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Today divider found! Collecting this screen's messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 5 message rows in view.
+[Debug] Scrolled down to load more messages.
+[Debug] No new messages after scroll. Reached bottom.
+[✓] Saved chat history to C:\whatsapp_exports\Jamie_chat_history.txt
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Phase 1] Scrolling up to find the first Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'Friday', bounds: [228,125][312,174]
+[Debug] Scrolled up to search for Today divider...
+[Debug] XML identical to previous. Could not find Today divider.
+[✖] Today divider not found for +971 55 567 4565. Skipping chat.
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Phase 1] Scrolling up to find the first Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'Today', bounds: [228,763][311,812]
+[Debug] Today divider found! Collecting this screen's messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 4 message rows in view.
+[Debug] Processing row 1/4
+[Debug] Row bounds: [26,127][168,177]
+[Debug] Message text: Ok
+[Debug] Message time: 4:56 PM
+[Debug] Direction: received
+[Collected] [4:56 PM] (received) Ok
+[Debug] Processing row 2/4
+[Debug] Row bounds: [26,181][454,259]
+[Debug] Message text: Wait. If you have time, you check Gmail now
+[Debug] Message time: 4:56 PM
+[Debug] Direction: received
+[Collected] [4:56 PM] (received) Wait. If you have time, you check Gmail now
+[Debug] Processing row 3/4
+[Debug] Row bounds: [319,821][514,871]
+[Debug] Message text: hello.
+[Debug] Message time: 1:46 AM
+[Debug] Direction: sent
+[Collected] [1:46 AM] (sent) hello.
+[Debug] Processing row 4/4
+[Debug] Row bounds: [219,875][514,876]
+[Debug] Message text: None
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Scrolling down to load more messages...
+[Debug] Found 8 message rows in view.
+[Debug] Processing row 1/8
+[Debug] Row bounds: [319,120][514,134]
+[Debug] Message text: hello.
+[Debug] Message time: 1:46 AM
+[Debug] Direction: sent
+[Debug] Processing row 2/8
+[Debug] Row bounds: [219,138][514,188]
+[Debug] Message text: Good morning.
+[Debug] Message time: 1:46 AM
+[Debug] Direction: received
+[Collected] [1:46 AM] (received) Good morning.
+[Debug] Processing row 3/8
+[Debug] Row bounds: [106,192][514,242]
+[Debug] Message text: Your pc is turned of fnow.
+[Debug] Message time: 1:47 AM
+[Debug] Direction: received
+[Collected] [1:47 AM] (received) Your pc is turned of fnow.
+[Debug] Processing row 4/8
+[Debug] Row bounds: [180,246][514,296]
+[Debug] Message text: Lets use RustDesk
+[Debug] Message time: 2:22 AM
+[Debug] Direction: received
+[Collected] [2:22 AM] (received) Lets use RustDesk
+[Debug] Processing row 5/8
+[Debug] Row bounds: [26,449][188,499]
+[Debug] Message text: Wait
+[Debug] Message time: 3:32 AM
+[Debug] Direction: received
+[Collected] [3:32 AM] (received) Wait
+[Debug] Processing row 6/8
+[Debug] Row bounds: [26,581][360,631]
+[Debug] Message text: I installed on phone?
+[Debug] Message time: 3:44 AM
+[Debug] Direction: received
+[Collected] [3:44 AM] (received) I installed on phone?
+[Debug] Processing row 7/8
+[Debug] Row bounds: [335,766][514,816]
+[Debug] Message text: yes.
+[Debug] Message time: 3:45 AM
+[Debug] Direction: sent
+[Collected] [3:45 AM] (sent) yes.
+[Debug] Processing row 8/8
+[Debug] Row bounds: [26,832][191,876]
+[Debug] Message text: Jack
+[Debug] Message time: 4:03 AM
+[Debug] Direction: received
+[Collected] [4:03 AM] (received) Jack
+[Debug] Scrolling down to load more messages...
+[Debug] Found 10 message rows in view.
+[Debug] Processing row 1/10
+[Debug] Row bounds: [26,120][454,192]
+[Debug] Message text: No find file of download folder in my phone
+[Debug] Message time: 4:03 AM
+[Debug] Direction: received
+[Collected] [4:03 AM] (received) No find file of download folder in my phone
+[Debug] Processing row 2/10
+[Debug] Row bounds: [366,208][514,258]
+[Debug] Message text: y
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) y
+[Debug] Processing row 3/10
+[Debug] Row bounds: [324,262][514,312]
+[Debug] Message text: okay,
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) okay,
+[Debug] Processing row 4/10
+[Debug] Row bounds: [252,316][514,366]
+[Debug] Message text: Just stop it.
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) Just stop it.
+[Debug] Processing row 5/10
+[Debug] Row bounds: [26,382][386,457]
+[Debug] Message text: Prefer, you show it in play store
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Prefer, you show it in play store
+[Debug] Processing row 6/10
+[Debug] Row bounds: [86,473][514,551]
+[Debug] Message text: I `m building code to do that task on pc. so lets stop it.
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) I `m building code to do that task on pc. so lets stop it.
+[Debug] Processing row 7/10
+[Debug] Row bounds: [26,567][338,617]
+[Debug] Message text: Than I download it
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Than I download it
+[Debug] Processing row 8/10
+[Debug] Row bounds: [86,633][514,739]
+[Debug] Message text: ok, If I can not do it here, I will send you message again so that we can try it at that time.
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) ok, If I can not do it here, I will send you message again so that we can try it at that time.
+[Debug] Processing row 9/10
+[Debug] Row bounds: [26,755][169,805]
+[Debug] Message text: Ok
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Ok
+[Debug] Processing row 10/10
+[Debug] Row bounds: [86,821][514,876]
+[Debug] Message text: and we got 50 USD from freelancer, it is our first money on freelancer.
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Scrolling down to load more messages...
+[Debug] Found 10 message rows in view.
+[Debug] Processing row 1/10
+[Debug] Row bounds: [86,120][514,125]
+[Debug] Message text: None
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Processing row 2/10
+[Debug] Row bounds: [127,129][514,206]
+[Debug] Message text: So on our paypal we have 74USD.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) So on our paypal we have 74USD.
+[Debug] Processing row 3/10
+[Debug] Row bounds: [180,210][514,287]
+[Debug] Message text: I hope you get 24 USD there.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) I hope you get 24 USD there.
+[Debug] Processing row 4/10
+[Debug] Row bounds: [26,303][199,353]
+[Debug] Message text: Ok.....
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Ok.....
+[Debug] Processing row 5/10
+[Debug] Row bounds: [26,357][198,407]
+[Debug] Message text: Great
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Great
+[Debug] Processing row 6/10
+[Debug] Row bounds: [159,423][514,473]
+[Debug] Message text: and I will use rest 50
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) and I will use rest 50
+[Debug] Processing row 7/10
+[Debug] Row bounds: [26,567][333,617]
+[Debug] Message text: Thank you
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Thank you
+[Debug] Processing row 8/10
+[Debug] Row bounds: [86,633][514,711]
+[Debug] Message text: So please withdraw 24 to your bank now.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) So please withdraw 24 to your bank now.
+[Debug] Processing row 9/10
+[Debug] Row bounds: [86,715][514,821]
+[Debug] Message text: and I will use that 50 for buy connects on upwork and also for other works.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) and I will use that 50 for buy connects on upwork and also for other works.
+[Debug] Processing row 10/10
+[Debug] Row bounds: [26,837][454,876]
+[Debug] Message text: Ok...I Will TF next time. I have class this time
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Scrolling down to load more messages...
+[Debug] Found 3 message rows in view.
+[Debug] Processing row 1/3
+[Debug] Row bounds: [26,120][454,142]
+[Debug] Message text: Ok...I Will TF next time. I have class this time
+[Debug] Message time: 4:06 AM
+[Debug] Direction: received
+[Collected] [4:06 AM] (received) Ok...I Will TF next time. I have class this time
+[Debug] Processing row 2/3
+[Debug] Row bounds: [351,158][514,208]
+[Debug] Message text: ok
+[Debug] Message time: 4:06 AM
+[Debug] Direction: sent
+[Collected] [4:06 AM] (sent) ok
+[Debug] Processing row 3/3
+[Debug] Row bounds: [303,838][514,876]
+[Debug] Message text: its ok.
+[Debug] Message time: 10:41 AM
+[Debug] Direction: sent
+[Collected] [10:41 AM] (sent) its ok.
+[Debug] Scrolling down to load more messages...
+[Debug] Found 10 message rows in view.
+[Debug] Processing row 1/10
+[Debug] Row bounds: [26,120][366,155]
+[Debug] Message text: What code you build is work?
+[Debug] Message time: 10:42 AM
+[Debug] Direction: received
+[Collected] [10:42 AM] (received) What code you build is work?
+[Debug] Processing row 2/10
+[Debug] Row bounds: [288,171][514,221]
+[Debug] Message text: not yet.
+[Debug] Message time: 10:42 AM
+[Debug] Direction: sent
+[Collected] [10:42 AM] (sent) not yet.
+[Debug] Processing row 3/10
+[Debug] Row bounds: [26,237][413,312]
+[Debug] Message text: Will you try anydesk phone again?
+[Debug] Message time: 10:43 AM
+[Debug] Direction: received
+[Collected] [10:43 AM] (received) Will you try anydesk phone again?
+[Debug] Processing row 4/10
+[Debug] Row bounds: [325,328][514,378]
+[Debug] Message text: yes.
+[Debug] Message time: 10:43 AM
+[Debug] Direction: sent
+[Collected] [10:43 AM] (sent) yes.
+[Debug] Processing row 5/10
+[Debug] Row bounds: [26,394][425,469]
+[Debug] Message text: Use it now, before I go to company
+[Debug] Message time: 10:43 AM
+[Debug] Direction: received
+[Collected] [10:43 AM] (received) Use it now, before I go to company
+[Debug] Processing row 6/10
+[Debug] Row bounds: [26,473][454,551]
+[Debug] Message text: Just morning I try anydesk phone in my PC, it is working
+[Debug] Message time: 10:44 AM
+[Debug] Direction: received
+[Collected] [10:44 AM] (received) Just morning I try anydesk phone in my PC, it is working
+[Debug] Processing row 7/10
+[Debug] Row bounds: [303,567][514,617]
+[Debug] Message text: Good.
+[Debug] Message time: 10:45 AM
+[Debug] Direction: sent
+[Collected] [10:45 AM] (sent) Good.
+[Debug] Processing row 8/10
+[Debug] Row bounds: [26,633][330,683]
+[Debug] Message text: You Will try now?
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) You Will try now?
+[Debug] Processing row 9/10
+[Debug] Row bounds: [325,699][514,749]
+[Debug] Message text: yes.
+[Debug] Message time: 10:45 AM
+[Debug] Direction: sent
+[Collected] [10:45 AM] (sent) yes.
+[Debug] Processing row 10/10
+[Debug] Row bounds: [196,753][514,803]
+[Debug] Message text: give me number
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) give me number
+[Debug] Scrolling down to load more messages...
+[Debug] Found 6 message rows in view.
+[Debug] Processing row 1/6
+[Debug] Row bounds: [26,126][377,565]
+[Debug] Message text: Hello there,
+
+I would like to share my address with you (339 970 971).
+
+AnyDesk is an easy to use Remote Desktop application and works without installation. You can download AnyDesk from:
+
+https://anydesk.com/
+
+Best
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) Hello there,
+
+I would like to share my address with you (339 970 971).
+
+AnyDesk is an easy to use Remote Desktop application and works without installation. You can download AnyDesk from:
+
+https://anydesk.com/
+
+Best
+[Debug] Processing row 2/6
+[Debug] Row bounds: [95,581][514,658]
+[Debug] Message text: please open anydesk on your phone.
+[Debug] Message time: 10:47 AM
+[Debug] Direction: received
+[Collected] [10:47 AM] (received) please open anydesk on your phone.
+[Debug] Processing row 3/6
+[Debug] Row bounds: [26,674][179,724]
+[Debug] Message text: Ok
+[Debug] Message time: 10:47 AM
+[Debug] Direction: received
+[Collected] [10:47 AM] (received) Ok
+[Debug] Processing row 4/6
+[Debug] Row bounds: [114,740][514,790]
+[Debug] Message text: please accept me again
+[Debug] Message time: 10:48 AM
+[Debug] Direction: received
+[Collected] [10:48 AM] (received) please accept me again
+[Debug] Processing row 5/6
+[Debug] Row bounds: [97,794][514,844]
+[Debug] Message text: problem while accessing.
+[Debug] Message time: 10:52 AM
+[Debug] Direction: received
+[Collected] [10:52 AM] (received) problem while accessing.
+[Debug] Processing row 6/6
+[Debug] Row bounds: [26,860][313,876]
+[Debug] Message text: You can't click?
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Scrolling down to load more messages...
+[Debug] Found 11 message rows in view.
+[Debug] Processing row 1/11
+[Debug] Row bounds: [325,132][514,182]
+[Debug] Message text: yes.
+[Debug] Message time: 10:53 AM
+[Debug] Direction: sent
+[Collected] [10:53 AM] (sent) yes.
+[Debug] Processing row 2/11
+[Debug] Row bounds: [142,186][514,236]
+[Debug] Message text: so I tried to reaccess
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) so I tried to reaccess
+[Debug] Processing row 3/11
+[Debug] Row bounds: [26,252][198,302]
+[Debug] Message text: Wait
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) Wait
+[Debug] Processing row 4/11
+[Debug] Row bounds: [26,306][246,356]
+[Debug] Message text: Try again
+[Debug] Message time: 10:55 AM
+[Debug] Direction: received
+[Collected] [10:55 AM] (received) Try again
+[Debug] Processing row 5/11
+[Debug] Row bounds: [91,372][514,422]
+[Debug] Message text: can not click anything yet.
+[Debug] Message time: 10:56 AM
+[Debug] Direction: received
+[Collected] [10:56 AM] (received) can not click anything yet.
+[Debug] Processing row 6/11
+[Debug] Row bounds: [26,438][341,488]
+[Debug] Message text: Wait I ask chatgpt
+[Debug] Message time: 10:56 AM
+[Debug] Direction: received
+[Collected] [10:56 AM] (received) Wait I ask chatgpt
+[Debug] Processing row 7/11
+[Debug] Row bounds: [26,492][423,542]
+[Debug] Message text: Please you connect again
+[Debug] Message time: 11:01 AM
+[Debug] Direction: received
+[Collected] [11:01 AM] (received) Please you connect again
+[Debug] Processing row 8/11
+[Debug] Row bounds: [335,558][514,608]
+[Debug] Message text: oh,
+[Debug] Message time: 11:07 AM
+[Debug] Direction: sent
+[Collected] [11:07 AM] (sent) oh,
+[Debug] Processing row 9/11
+[Debug] Row bounds: [86,612][514,718]
+[Debug] Message text: after connect several seconds, I can not control it again. perhaps, there is some problem.
+[Debug] Message time: 11:07 AM
+[Debug] Direction: received
+[Collected] [11:07 AM] (received) after connect several seconds, I can not control it again. perhaps, there is some problem.
+[Debug] Processing row 10/11
+[Debug] Row bounds: [121,722][514,799]
+[Debug] Message text: anyway, Please do your work now.
+[Debug] Message time: 11:07 AM
+[Debug] Direction: received
+[Collected] [11:07 AM] (received) anyway, Please do your work now.
+[Debug] Processing row 11/11
+[Debug] Row bounds: [86,803][514,876]
+[Debug] Message text: I will do it by myself here, If I need you help, will let you know.
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) I will do it by myself here, If I need you help, will let you know.
+[Debug] Scrolling down to load more messages...
+[Debug] Found 3 message rows in view.
+[Debug] Processing row 1/3
+[Debug] Row bounds: [186,120][514,180]
+[Debug] Message text: THank you for your support.
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) THank you for your support.
+[Debug] Processing row 2/3
+[Debug] Row bounds: [26,196][351,246]
+[Debug] Message text: Ok. I Will see again
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) Ok. I Will see again
+[Debug] Processing row 3/3
+[Debug] Row bounds: [26,250][279,300]
+[Debug] Message text: My pleasure
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) My pleasure
+[Debug] Scrolling down to load more messages...
+[Debug] Found 3 message rows in view.
+[Debug] Processing row 1/3
+[Debug] Row bounds: [26,124][351,174]
+[Debug] Message text: Ok. I Will see again
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Debug] Processing row 2/3
+[Debug] Row bounds: [26,178][279,228]
+[Debug] Message text: My pleasure
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Debug] Processing row 3/3
+[Debug] Row bounds: [341,818][514,868]
+[Debug] Message text: ok
+[Debug] Message time: 11:25 AM
+[Debug] Direction: sent
+[Collected] [11:25 AM] (sent) ok
+[Debug] Scrolling down to load more messages...
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\Jamie_chat_history.txt
+[*] Exporting chat for: Davide
+[OK] Chat opened for: Davide
+[Phase 1] Scrolling up to find the first Today divider...
+[Debug] Found 5 dividers in view.
+[Debug] Divider found: 'August 1, 2025', bounds: [188,120][351,148]
+[Debug] Divider found: 'August 5, 2025', bounds: [188,273][351,322]
+[Debug] Divider found: 'August 16, 2025', bounds: [183,422][357,471]
+[Debug] Divider found: 'Saturday', bounds: [216,596][323,645]
+[Debug] Divider found: 'Today', bounds: [228,760][311,809]
+[Debug] Today divider found! Collecting this screen's messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 2 message rows in view.
+[Debug] Processing row 1/2
+[Debug] Row bounds: [26,331][454,409]
+[Debug] Message text: 0x930370374BB7361FFB9e4C4e7EF61524e1dEF5ed
+[Debug] Message time: 6:17 PM
+[Debug] Direction: received
+[Collected] [6:17 PM] (received) 0x930370374BB7361FFB9e4C4e7EF61524e1dEF5ed
+[Debug] Processing row 2/2
+[Debug] Row bounds: [26,818][169,868]
+[Debug] Message text: hi
+[Debug] Message time: 10:58 AM
+[Debug] Direction: received
+[Collected] [10:58 AM] (received) hi
+[Debug] Scrolling down to load more messages...
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\Davide_chat_history.txt
+[*] Exporting chat for: Bharath vadde
+[OK] Chat opened for: Bharath vadde
+[Phase 1] Scrolling up to find the first Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'Yesterday', bounds: [212,459][328,508]
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'Friday', bounds: [228,398][312,447]
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'August 17, 2025', bounds: [183,476][357,525]
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'August 12, 2025', bounds: [183,704][357,753]
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Debug] Found 3 dividers on first screen.
+[Debug] First divider on screen: 'Saturday'
+[✖] First divider is not 'Today'. No chat today for +971 55 567 4565. Skipping.
+[*] Exporting chat for: Jamie
+[*] Exporting chat for: +971 55 567 4565
+[OK] Chat opened for: +971 55 567 4565
+[Debug] Found 3 dividers on first screen.
+[Debug] First divider on screen: 'Today'
+[Debug] 'Today' divider found on first screen. Proceeding to collect messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 7 message rows in view.
+[Debug] Processing row 1/7
+[Debug] Row bounds: [86,120][514,122]
+[Debug] Message text: None
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Processing row 2/7
+[Debug] Row bounds: [86,126][514,204]
+[Debug] Message text: anyway, when you have time, reply me.
+[Debug] Message time: 6:14 PM
+[Debug] Direction: received
+[Collected] [6:14 PM] (received) anyway, when you have time, reply me.
+[Debug] Processing row 3/7
+[Debug] Row bounds: [26,439][347,489]
+[Debug] Message text: hello good morning
+[Debug] Message time: 8:08 AM
+[Debug] Direction: received
+[Collected] [8:08 AM] (received) hello good morning
+[Debug] Processing row 4/7
+[Debug] Row bounds: [26,493][374,543]
+[Debug] Message text: what are the updates/
+[Debug] Message time: 8:08 AM
+[Debug] Direction: received
+[Collected] [8:08 AM] (received) what are the updates/
+[Debug] Processing row 5/7
+[Debug] Row bounds: [316,614][514,664]
+[Debug] Message text: hello
+[Debug] Message time: 12:33 PM
+[Debug] Direction: sent
+[Collected] [12:33 PM] (sent) hello
+[Debug] Processing row 6/7
+[Debug] Row bounds: [86,668][514,802]
+[Debug] Message text: I almost finished two tasks and can send you video file within this evening or tomorrow morning at least.
+[Debug] Message time: 12:36 PM
+[Debug] Direction: received
+[Collected] [12:36 PM] (received) I almost finished two tasks and can send you video file within this evening or tomorrow morning at least.
+[Debug] Processing row 7/7
+[Debug] Row bounds: [26,818][168,868]
+[Debug] Message text: Ok
+[Debug] Message time: 1:35 PM
+[Debug] Direction: received
+[Collected] [1:35 PM] (received) Ok
+[Debug] Scrolling down to load more messages...
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\+971 55 567 4565_chat_history.txt
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'Today', bounds: [228,393][311,442]
+[Debug] Today divider found! Collecting this screen's messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 5 message rows in view.
+[Debug] Processing row 1/5
+[Debug] Row bounds: [319,451][514,501]
+[Debug] Message text: hello.
+[Debug] Message time: 1:46 AM
+[Debug] Direction: sent
+[Collected] [1:46 AM] (sent) hello.
+[Debug] Processing row 2/5
+[Debug] Row bounds: [219,505][514,555]
+[Debug] Message text: Good morning.
+[Debug] Message time: 1:46 AM
+[Debug] Direction: received
+[Collected] [1:46 AM] (received) Good morning.
+[Debug] Processing row 3/5
+[Debug] Row bounds: [106,559][514,609]
+[Debug] Message text: Your pc is turned of fnow.
+[Debug] Message time: 1:47 AM
+[Debug] Direction: received
+[Collected] [1:47 AM] (received) Your pc is turned of fnow.
+[Debug] Processing row 4/5
+[Debug] Row bounds: [180,613][514,663]
+[Debug] Message text: Lets use RustDesk
+[Debug] Message time: 2:22 AM
+[Debug] Direction: received
+[Collected] [2:22 AM] (received) Lets use RustDesk
+[Debug] Processing row 5/5
+[Debug] Row bounds: [26,816][188,866]
+[Debug] Message text: Wait
+[Debug] Message time: 3:32 AM
+[Debug] Direction: received
+[Collected] [3:32 AM] (received) Wait
+[Debug] Scrolling down to load more messages...
+[Debug] Found 9 message rows in view.
+[Debug] Processing row 1/9
+[Debug] Row bounds: [26,161][360,211]
+[Debug] Message text: I installed on phone?
+[Debug] Message time: 3:44 AM
+[Debug] Direction: received
+[Collected] [3:44 AM] (received) I installed on phone?
+[Debug] Processing row 2/9
+[Debug] Row bounds: [335,346][514,396]
+[Debug] Message text: yes.
+[Debug] Message time: 3:45 AM
+[Debug] Direction: sent
+[Collected] [3:45 AM] (sent) yes.
+[Debug] Processing row 3/9
+[Debug] Row bounds: [26,412][191,462]
+[Debug] Message text: Jack
+[Debug] Message time: 4:03 AM
+[Debug] Direction: received
+[Collected] [4:03 AM] (received) Jack
+[Debug] Processing row 4/9
+[Debug] Row bounds: [26,466][454,544]
+[Debug] Message text: No find file of download folder in my phone
+[Debug] Message time: 4:03 AM
+[Debug] Direction: received
+[Collected] [4:03 AM] (received) No find file of download folder in my phone
+[Debug] Processing row 5/9
+[Debug] Row bounds: [366,560][514,610]
+[Debug] Message text: y
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) y
+[Debug] Processing row 6/9
+[Debug] Row bounds: [324,614][514,664]
+[Debug] Message text: okay,
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) okay,
+[Debug] Processing row 7/9
+[Debug] Row bounds: [252,668][514,718]
+[Debug] Message text: Just stop it.
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) Just stop it.
+[Debug] Processing row 8/9
+[Debug] Row bounds: [26,734][386,809]
+[Debug] Message text: Prefer, you show it in play store
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Prefer, you show it in play store
+[Debug] Processing row 9/9
+[Debug] Row bounds: [86,825][514,876]
+[Debug] Message text: I `m building code to do that task on pc. so lets stop it.
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) I `m building code to do that task on pc. so lets stop it.
+[Debug] Scrolling down to load more messages...
+[Debug] Found 9 message rows in view.
+[Debug] Processing row 1/9
+[Debug] Row bounds: [26,120][338,148]
+[Debug] Message text: Than I download it
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Than I download it
+[Debug] Processing row 2/9
+[Debug] Row bounds: [86,164][514,270]
+[Debug] Message text: ok, If I can not do it here, I will send you message again so that we can try it at that time.
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) ok, If I can not do it here, I will send you message again so that we can try it at that time.
+[Debug] Processing row 3/9
+[Debug] Row bounds: [26,286][169,336]
+[Debug] Message text: Ok
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Ok
+[Debug] Processing row 4/9
+[Debug] Row bounds: [86,352][514,457]
+[Debug] Message text: and we got 50 USD from freelancer, it is our first money on freelancer.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) and we got 50 USD from freelancer, it is our first money on freelancer.
+[Debug] Processing row 5/9
+[Debug] Row bounds: [127,461][514,538]
+[Debug] Message text: So on our paypal we have 74USD.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) So on our paypal we have 74USD.
+[Debug] Processing row 6/9
+[Debug] Row bounds: [180,542][514,619]
+[Debug] Message text: I hope you get 24 USD there.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) I hope you get 24 USD there.
+[Debug] Processing row 7/9
+[Debug] Row bounds: [26,635][199,685]
+[Debug] Message text: Ok.....
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Ok.....
+[Debug] Processing row 8/9
+[Debug] Row bounds: [26,689][198,739]
+[Debug] Message text: Great
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Great
+[Debug] Processing row 9/9
+[Debug] Row bounds: [159,755][514,805]
+[Debug] Message text: and I will use rest 50
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) and I will use rest 50
+[Debug] Scrolling down to load more messages...
+[Debug] Found 5 message rows in view.
+[Debug] Processing row 1/5
+[Debug] Row bounds: [26,124][333,174]
+[Debug] Message text: Thank you
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Thank you
+[Debug] Processing row 2/5
+[Debug] Row bounds: [86,190][514,268]
+[Debug] Message text: So please withdraw 24 to your bank now.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) So please withdraw 24 to your bank now.
+[Debug] Processing row 3/5
+[Debug] Row bounds: [86,272][514,378]
+[Debug] Message text: and I will use that 50 for buy connects on upwork and also for other works.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) and I will use that 50 for buy connects on upwork and also for other works.
+[Debug] Processing row 4/5
+[Debug] Row bounds: [26,394][454,472]
+[Debug] Message text: Ok...I Will TF next time. I have class this time
+[Debug] Message time: 4:06 AM
+[Debug] Direction: received
+[Collected] [4:06 AM] (received) Ok...I Will TF next time. I have class this time
+[Debug] Processing row 5/5
+[Debug] Row bounds: [351,488][514,538]
+[Debug] Message text: ok
+[Debug] Message time: 4:06 AM
+[Debug] Direction: sent
+[Collected] [4:06 AM] (sent) ok
+[Debug] Scrolling down to load more messages...
+[Debug] Found 8 message rows in view.
+[Debug] Processing row 1/8
+[Debug] Row bounds: [303,309][514,359]
+[Debug] Message text: its ok.
+[Debug] Message time: 10:41 AM
+[Debug] Direction: sent
+[Collected] [10:41 AM] (sent) its ok.
+[Debug] Processing row 2/8
+[Debug] Row bounds: [26,375][366,450]
+[Debug] Message text: What code you build is work?
+[Debug] Message time: 10:42 AM
+[Debug] Direction: received
+[Collected] [10:42 AM] (received) What code you build is work?
+[Debug] Processing row 3/8
+[Debug] Row bounds: [288,466][514,516]
+[Debug] Message text: not yet.
+[Debug] Message time: 10:42 AM
+[Debug] Direction: sent
+[Collected] [10:42 AM] (sent) not yet.
+[Debug] Processing row 4/8
+[Debug] Row bounds: [26,532][413,607]
+[Debug] Message text: Will you try anydesk phone again?
+[Debug] Message time: 10:43 AM
+[Debug] Direction: received
+[Collected] [10:43 AM] (received) Will you try anydesk phone again?
+[Debug] Processing row 5/8
+[Debug] Row bounds: [325,623][514,673]
+[Debug] Message text: yes.
+[Debug] Message time: 10:43 AM
+[Debug] Direction: sent
+[Collected] [10:43 AM] (sent) yes.
+[Debug] Processing row 6/8
+[Debug] Row bounds: [26,689][425,764]
+[Debug] Message text: Use it now, before I go to company
+[Debug] Message time: 10:43 AM
+[Debug] Direction: received
+[Collected] [10:43 AM] (received) Use it now, before I go to company
+[Debug] Processing row 7/8
+[Debug] Row bounds: [26,768][454,846]
+[Debug] Message text: Just morning I try anydesk phone in my PC, it is working
+[Debug] Message time: 10:44 AM
+[Debug] Direction: received
+[Collected] [10:44 AM] (received) Just morning I try anydesk phone in my PC, it is working
+[Debug] Processing row 8/8
+[Debug] Row bounds: [303,862][514,876]
+[Debug] Message text: Good.
+[Debug] Message time: None
+[Debug] Direction: sent
+[Debug] Scrolling down to load more messages...
+[Debug] Found 5 message rows in view.
+[Debug] Processing row 1/5
+[Debug] Row bounds: [26,120][330,152]
+[Debug] Message text: You Will try now?
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) You Will try now?
+[Debug] Processing row 2/5
+[Debug] Row bounds: [325,168][514,218]
+[Debug] Message text: yes.
+[Debug] Message time: 10:45 AM
+[Debug] Direction: sent
+[Collected] [10:45 AM] (sent) yes.
+[Debug] Processing row 3/5
+[Debug] Row bounds: [196,222][514,272]
+[Debug] Message text: give me number
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) give me number
+[Debug] Processing row 4/5
+[Debug] Row bounds: [26,420][377,859]
+[Debug] Message text: Hello there,
+
+I would like to share my address with you (339 970 971).
+
+AnyDesk is an easy to use Remote Desktop application and works without installation. You can download AnyDesk from:
+
+https://anydesk.com/
+
+Best
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) Hello there,
+
+I would like to share my address with you (339 970 971).
+
+AnyDesk is an easy to use Remote Desktop application and works without installation. You can download AnyDesk from:
+
+https://anydesk.com/
+
+Best
+[Debug] Processing row 5/5
+[Debug] Row bounds: [95,875][514,876]
+[Debug] Message text: None
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Scrolling down to load more messages...
+[Debug] Found 13 message rows in view.
+[Debug] Processing row 1/13
+[Debug] Row bounds: [95,120][514,172]
+[Debug] Message text: please open anydesk on your phone.
+[Debug] Message time: 10:47 AM
+[Debug] Direction: received
+[Collected] [10:47 AM] (received) please open anydesk on your phone.
+[Debug] Processing row 2/13
+[Debug] Row bounds: [26,188][179,238]
+[Debug] Message text: Ok
+[Debug] Message time: 10:47 AM
+[Debug] Direction: received
+[Collected] [10:47 AM] (received) Ok
+[Debug] Processing row 3/13
+[Debug] Row bounds: [114,254][514,304]
+[Debug] Message text: please accept me again
+[Debug] Message time: 10:48 AM
+[Debug] Direction: received
+[Collected] [10:48 AM] (received) please accept me again
+[Debug] Processing row 4/13
+[Debug] Row bounds: [97,308][514,358]
+[Debug] Message text: problem while accessing.
+[Debug] Message time: 10:52 AM
+[Debug] Direction: received
+[Collected] [10:52 AM] (received) problem while accessing.
+[Debug] Processing row 5/13
+[Debug] Row bounds: [26,374][313,424]
+[Debug] Message text: You can't click?
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) You can't click?
+[Debug] Processing row 6/13
+[Debug] Row bounds: [325,440][514,490]
+[Debug] Message text: yes.
+[Debug] Message time: 10:53 AM
+[Debug] Direction: sent
+[Collected] [10:53 AM] (sent) yes.
+[Debug] Processing row 7/13
+[Debug] Row bounds: [142,494][514,544]
+[Debug] Message text: so I tried to reaccess
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) so I tried to reaccess
+[Debug] Processing row 8/13
+[Debug] Row bounds: [26,560][198,610]
+[Debug] Message text: Wait
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) Wait
+[Debug] Processing row 9/13
+[Debug] Row bounds: [26,614][246,664]
+[Debug] Message text: Try again
+[Debug] Message time: 10:55 AM
+[Debug] Direction: received
+[Collected] [10:55 AM] (received) Try again
+[Debug] Processing row 10/13
+[Debug] Row bounds: [91,680][514,730]
+[Debug] Message text: can not click anything yet.
+[Debug] Message time: 10:56 AM
+[Debug] Direction: received
+[Collected] [10:56 AM] (received) can not click anything yet.
+[Debug] Processing row 11/13
+[Debug] Row bounds: [26,746][341,796]
+[Debug] Message text: Wait I ask chatgpt
+[Debug] Message time: 10:56 AM
+[Debug] Direction: received
+[Collected] [10:56 AM] (received) Wait I ask chatgpt
+[Debug] Processing row 12/13
+[Debug] Row bounds: [26,800][423,850]
+[Debug] Message text: Please you connect again
+[Debug] Message time: 11:01 AM
+[Debug] Direction: received
+[Collected] [11:01 AM] (received) Please you connect again
+[Debug] Processing row 13/13
+[Debug] Row bounds: [335,866][514,876]
+[Debug] Message text: oh,
+[Debug] Message time: None
+[Debug] Direction: sent
+[Debug] Scrolling down to load more messages...
+[Debug] Found 7 message rows in view.
+[Debug] Processing row 1/7
+[Debug] Row bounds: [335,120][514,128]
+[Debug] Message text: oh,
+[Debug] Message time: 11:07 AM
+[Debug] Direction: sent
+[Collected] [11:07 AM] (sent) oh,
+[Debug] Processing row 2/7
+[Debug] Row bounds: [86,132][514,238]
+[Debug] Message text: after connect several seconds, I can not control it again. perhaps, there is some problem.
+[Debug] Message time: 11:07 AM
+[Debug] Direction: received
+[Collected] [11:07 AM] (received) after connect several seconds, I can not control it again. perhaps, there is some problem.
+[Debug] Processing row 3/7
+[Debug] Row bounds: [121,242][514,319]
+[Debug] Message text: anyway, Please do your work now.
+[Debug] Message time: 11:07 AM
+[Debug] Direction: received
+[Collected] [11:07 AM] (received) anyway, Please do your work now.
+[Debug] Processing row 4/7
+[Debug] Row bounds: [86,323][514,401]
+[Debug] Message text: I will do it by myself here, If I need you help, will let you know.
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) I will do it by myself here, If I need you help, will let you know.
+[Debug] Processing row 5/7
+[Debug] Row bounds: [186,405][514,482]
+[Debug] Message text: THank you for your support.
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) THank you for your support.
+[Debug] Processing row 6/7
+[Debug] Row bounds: [26,498][351,548]
+[Debug] Message text: Ok. I Will see again
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) Ok. I Will see again
+[Debug] Processing row 7/7
+[Debug] Row bounds: [26,552][279,602]
+[Debug] Message text: My pleasure
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) My pleasure
+[Debug] Scrolling down to load more messages...
+[Debug] Found 3 message rows in view.
+[Debug] Processing row 1/3
+[Debug] Row bounds: [26,124][351,174]
+[Debug] Message text: Ok. I Will see again
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Debug] Processing row 2/3
+[Debug] Row bounds: [26,178][279,228]
+[Debug] Message text: My pleasure
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Debug] Processing row 3/3
+[Debug] Row bounds: [341,818][514,868]
+[Debug] Message text: ok
+[Debug] Message time: 11:25 AM
+[Debug] Direction: sent
+[Collected] [11:25 AM] (sent) ok
+[Debug] Scrolling down to load more messages...
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\Jamie_chat_history.txt
+[*] Exporting chat for: Davide
+[OK] Chat opened for: Davide
+[Debug] Found 5 dividers on first screen.
+[Debug] First divider on screen: 'Today'
+[Debug] 'Today' divider found on first screen. Proceeding to collect messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 2 message rows in view.
+[Debug] Processing row 1/2
+[Debug] Row bounds: [26,331][454,409]
+[Debug] Message text: 0x930370374BB7361FFB9e4C4e7EF61524e1dEF5ed
+[Debug] Message time: 6:17 PM
+[Debug] Direction: received
+[Collected] [6:17 PM] (received) 0x930370374BB7361FFB9e4C4e7EF61524e1dEF5ed
+[Debug] Processing row 2/2
+[Debug] Row bounds: [26,818][169,868]
+[Debug] Message text: hi
+[Debug] Message time: 10:58 AM
+[Debug] Direction: received
+[Collected] [10:58 AM] (received) hi
+[Debug] Scrolling down to load more messages...
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\Davide_chat_history.txt
+[*] Exporting chat for: Bharath vadde
+[OK] Chat opened for: Bharath vadde
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'Yesterday', bounds: [212,413][328,462]
+[✖] Found divider 'Yesterday' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: Billy klein
+[OK] Chat opened for: Billy klein
+[Debug] Found 1 dividers on first screen.
+[Debug] First divider on screen: 'Saturday'
+[✖] First divider is not 'Today'. No chat today for Billy klein. Skipping.
+[*] Exporting chat for: +61 417 383 605
+[OK] Chat opened for: +61 417 383 605
+[Debug] Found 1 dividers on first screen.
+[Debug] First divider on screen: 'Wednesday'
+[✖] First divider is not 'Today'. No chat today for +61 417 383 605. Skipping.
+[*] Exporting chat for: Imadeldin Ahmed
+[ERROR] Failed to open chat for Imadeldin Ahmed: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+Traceback (most recent call last):
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 259, in export_chat_without_media
+    open_chat_by_name(contact)  # your function to open chat
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 175, in open_chat_by_name
+    raise RuntimeError("Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.")
+RuntimeError: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+[*] Exporting chat for: Jamie
+[OK] Chat opened for: Jamie
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'Today', bounds: [228,744][311,793]
+[Debug] Today divider found! Collecting this screen's messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 4 message rows in view.
+[Debug] Processing row 1/4
+[Debug] Row bounds: [26,120][168,158]
+[Debug] Message text: Ok
+[Debug] Message time: 4:56 PM
+[Debug] Direction: received
+[Collected] [4:56 PM] (received) Ok
+[Debug] Processing row 2/4
+[Debug] Row bounds: [26,162][454,240]
+[Debug] Message text: Wait. If you have time, you check Gmail now
+[Debug] Message time: 4:56 PM
+[Debug] Direction: received
+[Collected] [4:56 PM] (received) Wait. If you have time, you check Gmail now
+[Debug] Processing row 3/4
+[Debug] Row bounds: [319,802][514,852]
+[Debug] Message text: hello.
+[Debug] Message time: 1:46 AM
+[Debug] Direction: sent
+[Collected] [1:46 AM] (sent) hello.
+[Debug] Processing row 4/4
+[Debug] Row bounds: [219,856][514,876]
+[Debug] Message text: Good morning.
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Scrolling down to load more messages...
+[Debug] Found 8 message rows in view.
+[Debug] Processing row 1/8
+[Debug] Row bounds: [219,120][514,153]
+[Debug] Message text: Good morning.
+[Debug] Message time: 1:46 AM
+[Debug] Direction: received
+[Collected] [1:46 AM] (received) Good morning.
+[Debug] Processing row 2/8
+[Debug] Row bounds: [106,157][514,207]
+[Debug] Message text: Your pc is turned of fnow.
+[Debug] Message time: 1:47 AM
+[Debug] Direction: received
+[Collected] [1:47 AM] (received) Your pc is turned of fnow.
+[Debug] Processing row 3/8
+[Debug] Row bounds: [180,211][514,261]
+[Debug] Message text: Lets use RustDesk
+[Debug] Message time: 2:22 AM
+[Debug] Direction: received
+[Collected] [2:22 AM] (received) Lets use RustDesk
+[Debug] Processing row 4/8
+[Debug] Row bounds: [26,414][188,464]
+[Debug] Message text: Wait
+[Debug] Message time: 3:32 AM
+[Debug] Direction: received
+[Collected] [3:32 AM] (received) Wait
+[Debug] Processing row 5/8
+[Debug] Row bounds: [26,546][360,596]
+[Debug] Message text: I installed on phone?
+[Debug] Message time: 3:44 AM
+[Debug] Direction: received
+[Collected] [3:44 AM] (received) I installed on phone?
+[Debug] Processing row 6/8
+[Debug] Row bounds: [335,731][514,781]
+[Debug] Message text: yes.
+[Debug] Message time: 3:45 AM
+[Debug] Direction: sent
+[Collected] [3:45 AM] (sent) yes.
+[Debug] Processing row 7/8
+[Debug] Row bounds: [26,797][191,847]
+[Debug] Message text: Jack
+[Debug] Message time: 4:03 AM
+[Debug] Direction: received
+[Collected] [4:03 AM] (received) Jack
+[Debug] Processing row 8/8
+[Debug] Row bounds: [26,851][454,876]
+[Debug] Message text: No find file of download folder in my phone
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Scrolling down to load more messages...
+[Debug] Found 10 message rows in view.
+[Debug] Processing row 1/10
+[Debug] Row bounds: [26,120][454,146]
+[Debug] Message text: No find file of download folder in my phone
+[Debug] Message time: 4:03 AM
+[Debug] Direction: received
+[Collected] [4:03 AM] (received) No find file of download folder in my phone
+[Debug] Processing row 2/10
+[Debug] Row bounds: [366,162][514,212]
+[Debug] Message text: y
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) y
+[Debug] Processing row 3/10
+[Debug] Row bounds: [324,216][514,266]
+[Debug] Message text: okay,
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) okay,
+[Debug] Processing row 4/10
+[Debug] Row bounds: [252,270][514,320]
+[Debug] Message text: Just stop it.
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) Just stop it.
+[Debug] Processing row 5/10
+[Debug] Row bounds: [26,336][386,411]
+[Debug] Message text: Prefer, you show it in play store
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Prefer, you show it in play store
+[Debug] Processing row 6/10
+[Debug] Row bounds: [86,427][514,505]
+[Debug] Message text: I `m building code to do that task on pc. so lets stop it.
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) I `m building code to do that task on pc. so lets stop it.
+[Debug] Processing row 7/10
+[Debug] Row bounds: [26,521][338,571]
+[Debug] Message text: Than I download it
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Than I download it
+[Debug] Processing row 8/10
+[Debug] Row bounds: [86,587][514,693]
+[Debug] Message text: ok, If I can not do it here, I will send you message again so that we can try it at that time.
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) ok, If I can not do it here, I will send you message again so that we can try it at that time.
+[Debug] Processing row 9/10
+[Debug] Row bounds: [26,709][169,759]
+[Debug] Message text: Ok
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Ok
+[Debug] Processing row 10/10
+[Debug] Row bounds: [86,775][514,876]
+[Debug] Message text: and we got 50 USD from freelancer, it is our first money on freelancer.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) and we got 50 USD from freelancer, it is our first money on freelancer.
+[Debug] Scrolling down to load more messages...
+[Debug] Found 9 message rows in view.
+[Debug] Processing row 1/9
+[Debug] Row bounds: [127,120][514,155]
+[Debug] Message text: So on our paypal we have 74USD.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) So on our paypal we have 74USD.
+[Debug] Processing row 2/9
+[Debug] Row bounds: [180,159][514,236]
+[Debug] Message text: I hope you get 24 USD there.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) I hope you get 24 USD there.
+[Debug] Processing row 3/9
+[Debug] Row bounds: [26,252][199,302]
+[Debug] Message text: Ok.....
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Ok.....
+[Debug] Processing row 4/9
+[Debug] Row bounds: [26,306][198,356]
+[Debug] Message text: Great
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Great
+[Debug] Processing row 5/9
+[Debug] Row bounds: [159,372][514,422]
+[Debug] Message text: and I will use rest 50
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) and I will use rest 50
+[Debug] Processing row 6/9
+[Debug] Row bounds: [26,516][333,566]
+[Debug] Message text: Thank you
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Thank you
+[Debug] Processing row 7/9
+[Debug] Row bounds: [86,582][514,660]
+[Debug] Message text: So please withdraw 24 to your bank now.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) So please withdraw 24 to your bank now.
+[Debug] Processing row 8/9
+[Debug] Row bounds: [86,664][514,770]
+[Debug] Message text: and I will use that 50 for buy connects on upwork and also for other works.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) and I will use that 50 for buy connects on upwork and also for other works.
+[Debug] Processing row 9/9
+[Debug] Row bounds: [26,786][454,864]
+[Debug] Message text: Ok...I Will TF next time. I have class this time
+[Debug] Message time: 4:06 AM
+[Debug] Direction: received
+[Collected] [4:06 AM] (received) Ok...I Will TF next time. I have class this time
+[Debug] Scrolling down to load more messages...
+[Debug] Found 3 message rows in view.
+[Debug] Processing row 1/3
+[Debug] Row bounds: [351,120][514,123]
+[Debug] Message text: None
+[Debug] Message time: None
+[Debug] Direction: sent
+[Debug] Processing row 2/3
+[Debug] Row bounds: [303,753][514,803]
+[Debug] Message text: its ok.
+[Debug] Message time: 10:41 AM
+[Debug] Direction: sent
+[Collected] [10:41 AM] (sent) its ok.
+[Debug] Processing row 3/3
+[Debug] Row bounds: [26,819][366,876]
+[Debug] Message text: What code you build is work?
+[Debug] Message time: 10:42 AM
+[Debug] Direction: received
+[Collected] [10:42 AM] (received) What code you build is work?
+[Debug] Scrolling down to load more messages...
+[Debug] Found 10 message rows in view.
+[Debug] Processing row 1/10
+[Debug] Row bounds: [26,120][366,128]
+[Debug] Message text: None
+[Debug] Message time: 10:42 AM
+[Debug] Direction: received
+[Debug] Processing row 2/10
+[Debug] Row bounds: [288,144][514,194]
+[Debug] Message text: not yet.
+[Debug] Message time: 10:42 AM
+[Debug] Direction: sent
+[Collected] [10:42 AM] (sent) not yet.
+[Debug] Processing row 3/10
+[Debug] Row bounds: [26,210][413,285]
+[Debug] Message text: Will you try anydesk phone again?
+[Debug] Message time: 10:43 AM
+[Debug] Direction: received
+[Collected] [10:43 AM] (received) Will you try anydesk phone again?
+[Debug] Processing row 4/10
+[Debug] Row bounds: [325,301][514,351]
+[Debug] Message text: yes.
+[Debug] Message time: 10:43 AM
+[Debug] Direction: sent
+[Collected] [10:43 AM] (sent) yes.
+[Debug] Processing row 5/10
+[Debug] Row bounds: [26,367][425,442]
+[Debug] Message text: Use it now, before I go to company
+[Debug] Message time: 10:43 AM
+[Debug] Direction: received
+[Collected] [10:43 AM] (received) Use it now, before I go to company
+[Debug] Processing row 6/10
+[Debug] Row bounds: [26,446][454,524]
+[Debug] Message text: Just morning I try anydesk phone in my PC, it is working
+[Debug] Message time: 10:44 AM
+[Debug] Direction: received
+[Collected] [10:44 AM] (received) Just morning I try anydesk phone in my PC, it is working
+[Debug] Processing row 7/10
+[Debug] Row bounds: [303,540][514,590]
+[Debug] Message text: Good.
+[Debug] Message time: 10:45 AM
+[Debug] Direction: sent
+[Collected] [10:45 AM] (sent) Good.
+[Debug] Processing row 8/10
+[Debug] Row bounds: [26,606][330,656]
+[Debug] Message text: You Will try now?
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) You Will try now?
+[Debug] Processing row 9/10
+[Debug] Row bounds: [325,672][514,722]
+[Debug] Message text: yes.
+[Debug] Message time: 10:45 AM
+[Debug] Direction: sent
+[Collected] [10:45 AM] (sent) yes.
+[Debug] Processing row 10/10
+[Debug] Row bounds: [196,726][514,776]
+[Debug] Message text: give me number
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) give me number
+[Debug] Scrolling down to load more messages...
+[Debug] Found 6 message rows in view.
+[Debug] Processing row 1/6
+[Debug] Row bounds: [26,120][377,548]
+[Debug] Message text: Hello there,
+
+I would like to share my address with you (339 970 971).
+
+AnyDesk is an easy to use Remote Desktop application and works without installation. You can download AnyDesk from:
+
+https://anydesk.com/
+
+Best
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) Hello there,
+
+I would like to share my address with you (339 970 971).
+
+AnyDesk is an easy to use Remote Desktop application and works without installation. You can download AnyDesk from:
+
+https://anydesk.com/
+
+Best
+[Debug] Processing row 2/6
+[Debug] Row bounds: [95,564][514,641]
+[Debug] Message text: please open anydesk on your phone.
+[Debug] Message time: 10:47 AM
+[Debug] Direction: received
+[Collected] [10:47 AM] (received) please open anydesk on your phone.
+[Debug] Processing row 3/6
+[Debug] Row bounds: [26,657][179,707]
+[Debug] Message text: Ok
+[Debug] Message time: 10:47 AM
+[Debug] Direction: received
+[Collected] [10:47 AM] (received) Ok
+[Debug] Processing row 4/6
+[Debug] Row bounds: [114,723][514,773]
+[Debug] Message text: please accept me again
+[Debug] Message time: 10:48 AM
+[Debug] Direction: received
+[Collected] [10:48 AM] (received) please accept me again
+[Debug] Processing row 5/6
+[Debug] Row bounds: [97,777][514,827]
+[Debug] Message text: problem while accessing.
+[Debug] Message time: 10:52 AM
+[Debug] Direction: received
+[Collected] [10:52 AM] (received) problem while accessing.
+[Debug] Processing row 6/6
+[Debug] Row bounds: [26,843][313,876]
+[Debug] Message text: You can't click?
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) You can't click?
+[Debug] Scrolling down to load more messages...
+[Debug] Found 11 message rows in view.
+[Debug] Processing row 1/11
+[Debug] Row bounds: [325,135][514,185]
+[Debug] Message text: yes.
+[Debug] Message time: 10:53 AM
+[Debug] Direction: sent
+[Collected] [10:53 AM] (sent) yes.
+[Debug] Processing row 2/11
+[Debug] Row bounds: [142,189][514,239]
+[Debug] Message text: so I tried to reaccess
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) so I tried to reaccess
+[Debug] Processing row 3/11
+[Debug] Row bounds: [26,255][198,305]
+[Debug] Message text: Wait
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) Wait
+[Debug] Processing row 4/11
+[Debug] Row bounds: [26,309][246,359]
+[Debug] Message text: Try again
+[Debug] Message time: 10:55 AM
+[Debug] Direction: received
+[Collected] [10:55 AM] (received) Try again
+[Debug] Processing row 5/11
+[Debug] Row bounds: [91,375][514,425]
+[Debug] Message text: can not click anything yet.
+[Debug] Message time: 10:56 AM
+[Debug] Direction: received
+[Collected] [10:56 AM] (received) can not click anything yet.
+[Debug] Processing row 6/11
+[Debug] Row bounds: [26,441][341,491]
+[Debug] Message text: Wait I ask chatgpt
+[Debug] Message time: 10:56 AM
+[Debug] Direction: received
+[Collected] [10:56 AM] (received) Wait I ask chatgpt
+[Debug] Processing row 7/11
+[Debug] Row bounds: [26,495][423,545]
+[Debug] Message text: Please you connect again
+[Debug] Message time: 11:01 AM
+[Debug] Direction: received
+[Collected] [11:01 AM] (received) Please you connect again
+[Debug] Processing row 8/11
+[Debug] Row bounds: [335,561][514,611]
+[Debug] Message text: oh,
+[Debug] Message time: 11:07 AM
+[Debug] Direction: sent
+[Collected] [11:07 AM] (sent) oh,
+[Debug] Processing row 9/11
+[Debug] Row bounds: [86,615][514,721]
+[Debug] Message text: after connect several seconds, I can not control it again. perhaps, there is some problem.
+[Debug] Message time: 11:07 AM
+[Debug] Direction: received
+[Collected] [11:07 AM] (received) after connect several seconds, I can not control it again. perhaps, there is some problem.
+[Debug] Processing row 10/11
+[Debug] Row bounds: [121,725][514,802]
+[Debug] Message text: anyway, Please do your work now.
+[Debug] Message time: 11:07 AM
+[Debug] Direction: received
+[Collected] [11:07 AM] (received) anyway, Please do your work now.
+[Debug] Processing row 11/11
+[Debug] Row bounds: [86,806][514,876]
+[Debug] Message text: I will do it by myself here, If I need you help, will let you know.
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) I will do it by myself here, If I need you help, will let you know.
+[Debug] Scrolling down to load more messages...
+[Debug] Found 3 message rows in view.
+[Debug] Processing row 1/3
+[Debug] Row bounds: [186,120][514,184]
+[Debug] Message text: THank you for your support.
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) THank you for your support.
+[Debug] Processing row 2/3
+[Debug] Row bounds: [26,200][351,250]
+[Debug] Message text: Ok. I Will see again
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) Ok. I Will see again
+[Debug] Processing row 3/3
+[Debug] Row bounds: [26,254][279,304]
+[Debug] Message text: My pleasure
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) My pleasure
+[Debug] Scrolling down to load more messages...
+[Debug] Found 3 message rows in view.
+[Debug] Processing row 1/3
+[Debug] Row bounds: [26,124][351,174]
+[Debug] Message text: Ok. I Will see again
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Debug] Processing row 2/3
+[Debug] Row bounds: [26,178][279,228]
+[Debug] Message text: My pleasure
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Debug] Processing row 3/3
+[Debug] Row bounds: [341,818][514,868]
+[Debug] Message text: ok
+[Debug] Message time: 11:25 AM
+[Debug] Direction: sent
+[Collected] [11:25 AM] (sent) ok
+[Debug] Scrolling down to load more messages...
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\Jamie_chat_history.txt
+[*] Exporting chat for: +61 417 383 605
+[OK] Chat opened for: +61 417 383 605
+[Debug] Found 1 dividers on first screen.
+[Debug] First divider on screen: 'Wednesday'
+[✖] First divider is not 'Today'. No chat today for +61 417 383 605. Skipping.
+[*] Exporting chat for: Collin Brown
+[ERROR] Failed to open chat for Collin Brown: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+Traceback (most recent call last):
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 259, in export_chat_without_media
+    open_chat_by_name(contact)  # your function to open chat
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 175, in open_chat_by_name
+    raise RuntimeError("Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.")
+RuntimeError: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+[*] Exporting chat for: Joe Marsilla
+[*] Exporting chat for: Collin Brown
+[Debug] Searching for contact: 'Collin Brown'
+[OK] Chat opened for: Collin Brown
+[Debug] Found 4 dividers on first screen.
+[Debug] First divider on screen: 'August 14, 2025'
+[✖] First divider is not 'Today'. No chat today for Collin Brown. Skipping.
+[*] Exporting chat for: +1 (469) 901-0575
+[Debug] Searching for contact: '+1 (469) 901-0575'
+[Debug] Exact match failed, attempting partial match.
+[ERROR] Failed to open chat for +1 (469) 901-0575: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+Traceback (most recent call last):
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 260, in export_chat_without_media
+    open_chat_by_name(contact)  # your function to open chat
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 176, in open_chat_by_name
+    raise RuntimeError("Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.")
+RuntimeError: Could not open the requested chat. Adjust CHAT_NAME or scroll/search manually once to cache it.
+[*] Exporting chat for: +254 710 901946
+[Debug] Searching for contact: '+254 710 901946'
+[OK] Chat opened for: +254 710 901946
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'August 7, 2025', bounds: [188,783][351,832]
+[✖] Found divider 'August 7, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: Billy klein
+[Debug] Searching for contact: 'Billy klein'
+[OK] Chat opened for: Billy klein
+[Debug] Found 1 dividers on first screen.
+[Debug] First divider on screen: 'Saturday'
+[✖] First divider is not 'Today'. No chat today for Billy klein. Skipping.
+[*] Exporting chat for: Rofayl Saadat
+[Debug] Searching for contact: 'Rofayl Saadat'
+[OK] Chat opened for: Rofayl Saadat
+[Debug] Found 2 dividers on first screen.
+[Debug] First divider on screen: 'August 6, 2025'
+[✖] First divider is not 'Today'. No chat today for Rofayl Saadat. Skipping.
+[*] Exporting chat for: +61 417 383 605
+[Debug] Searching for contact: '+61 417 383 605'
+[OK] Chat opened for: +61 417 383 605
+[Debug] Found 1 dividers on first screen.
+[Debug] First divider on screen: 'Wednesday'
+[✖] First divider is not 'Today'. No chat today for +61 417 383 605. Skipping.
+[*] Exporting chat for: Jamie
+[Debug] Searching for contact: 'Jamie'
+[ERROR] Failed to open chat for Jamie: Could not open the requested chat.
+Traceback (most recent call last):
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 271, in export_chat_without_media
+    open_chat_by_name(contact)  # your function to open chat
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 186, in open_chat_by_name
+    raise RuntimeError("Could not open the requested chat.")
+RuntimeError: Could not open the requested chat.
+[*] Exporting chat for: +61 417 383 605
+[Debug] Searching for contact: '61417383605'
+[Debug] Direct input failed, trying character by character...
+[ERROR] Failed to open chat for +61 417 383 605: Could not open the requested chat.
+Traceback (most recent call last):
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 276, in export_chat_without_media
+    open_chat_by_name(contact)  # your function to open chat
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 192, in open_chat_by_name
+    raise RuntimeError("Could not open the requested chat.")
+RuntimeError: Could not open the requested chat.
+[*] Exporting chat for: +1 (240) 731-5766
+[Debug] Searching for contact: '1240731-5766'
+[Debug] Direct input failed, trying character by character...
+[*] Exporting chat for: Billy klein
+[Debug] Searching for contact: 'Billyklein'
+[ERROR] Failed to open chat for Billy klein: Could not open the requested chat.
+Traceback (most recent call last):
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 273, in export_chat_without_media
+    open_chat_by_name(contact)  # your function to open chat
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 189, in open_chat_by_name
+    raise RuntimeError("Could not open the requested chat.")
+RuntimeError: Could not open the requested chat.
+[*] Exporting chat for: Collin Brown
+[Debug] Searching for contact: 'CollinBrown'
+[ERROR] Failed to open chat for Collin Brown: Could not open the requested chat.
+Traceback (most recent call last):
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 273, in export_chat_without_media
+    open_chat_by_name(contact)  # your function to open chat
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 189, in open_chat_by_name
+    raise RuntimeError("Could not open the requested chat.")
+RuntimeError: Could not open the requested chat.
+[*] Exporting chat for: +233 59 656 0242
+[Debug] Searching for contact: '233 59 656 0242'
+[ERROR] Failed to open chat for +233 59 656 0242: Could not open the requested chat.
+Traceback (most recent call last):
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 273, in export_chat_without_media
+    open_chat_by_name(contact)  # your function to open chat
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Project\Upwork\WhatsappChatHistory\daily_export.py", line 189, in open_chat_by_name
+    raise RuntimeError("Could not open the requested chat.")
+RuntimeError: Could not open the requested chat.
+[*] Exporting chat for: Joe Marsilla
+[Debug] Searching for contact: 'Joe Marsilla'
+[OK] Chat opened for: Joe Marsilla
+[Debug] Found 2 dividers on first screen.
+[Debug] First divider on screen: 'July 9, 2025'
+[✖] First divider is not 'Today'. No chat today for Joe Marsilla. Skipping.
+[*] Exporting chat for: Rofayl Saadat
+[Debug] Searching for contact: 'Rofayl Saadat'
+[OK] Chat opened for: Rofayl Saadat
+[Debug] Found 2 dividers on first screen.
+[Debug] First divider on screen: 'August 6, 2025'
+[✖] First divider is not 'Today'. No chat today for Rofayl Saadat. Skipping.
+[*] Exporting chat for: +1 (858) 241-1222
+[Debug] Searching for contact: '1 858 2411222'
+[OK] Chat opened for: +1 (858) 241-1222
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 2 dividers in view.
+[Debug] Divider found: 'July 22, 2025', bounds: [196,650][344,699]
+[✖] Found divider 'July 22, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: +1 (240) 731-5766
+[Debug] Searching for contact: '1 240 7315766'
+[OK] Chat opened for: +1 (240) 731-5766
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'August 5, 2025', bounds: [188,125][351,174]
+[✖] Found divider 'August 5, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: +233 59 656 0242
+[Debug] Searching for contact: '233 59 656 0242'
+[OK] Chat opened for: +233 59 656 0242
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 2 dividers in view.
+[Debug] Divider found: 'July 13, 2025', bounds: [196,169][344,218]
+[✖] Found divider 'July 13, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: Ben Mose
+[Debug] Searching for contact: 'Ben Mose'
+[OK] Chat opened for: Ben Mose
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 3 dividers in view.
+[Debug] Divider found: 'July 31, 2025', bounds: [196,518][344,567]
+[✖] Found divider 'July 31, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: +254 710 901946
+[Debug] Searching for contact: '254 710 901946'
+[OK] Chat opened for: +254 710 901946
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'August 7, 2025', bounds: [188,857][351,876]
+[✖] Found divider 'August 7, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: Bharath vadde
+[Debug] Searching for contact: 'Bharath vadde'
+[OK] Chat opened for: Bharath vadde
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'Yesterday', bounds: [212,437][328,486]
+[✖] Found divider 'Yesterday' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: Rofayl Saadat
+[Debug] Searching for contact: 'Rofayl Saadat'
+[OK] Chat opened for: Rofayl Saadat
+[Debug] Found 2 dividers on first screen.
+[Debug] First divider on screen: 'August 6, 2025'
+[✖] First divider is not 'Today'. No chat today for Rofayl Saadat. Skipping.
+[*] Exporting chat for: +1 (858) 241-1222
+[Debug] Searching for contact: '1 858 2411222'
+[OK] Chat opened for: +1 (858) 241-1222
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'July 22, 2025', bounds: [196,757][344,806]
+[✖] Found divider 'July 22, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: +1 (240) 731-5766
+[Debug] Searching for contact: '1 240 7315766'
+[OK] Chat opened for: +1 (240) 731-5766
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'August 5, 2025', bounds: [188,125][351,174]
+[✖] Found divider 'August 5, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: Joe Marsilla
+[Debug] Searching for contact: 'Joe Marsilla'
+[OK] Chat opened for: Joe Marsilla
+[Debug] Found 2 dividers on first screen.
+[Debug] First divider on screen: 'July 9, 2025'
+[✖] First divider is not 'Today'. No chat today for Joe Marsilla. Skipping.
+[*] Exporting chat for: Jamie
+[Debug] Searching for contact: 'Jamie'
+[OK] Chat opened for: Jamie
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'Today', bounds: [228,120][311,135]
+[Debug] Today divider found! Collecting this screen's messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 7 message rows in view.
+[Debug] Processing row 1/7
+[Debug] Row bounds: [319,144][514,194]
+[Debug] Message text: hello.
+[Debug] Message time: 1:46 AM
+[Debug] Direction: sent
+[Collected] [1:46 AM] (sent) hello.
+[Debug] Processing row 2/7
+[Debug] Row bounds: [219,198][514,248]
+[Debug] Message text: Good morning.
+[Debug] Message time: 1:47 AM
+[Debug] Direction: received
+[Collected] [1:47 AM] (received) Good morning.
+[Debug] Processing row 3/7
+[Debug] Row bounds: [106,252][514,302]
+[Debug] Message text: Your pc is turned of fnow.
+[Debug] Message time: 1:47 AM
+[Debug] Direction: received
+[Collected] [1:47 AM] (received) Your pc is turned of fnow.
+[Debug] Processing row 4/7
+[Debug] Row bounds: [180,306][514,356]
+[Debug] Message text: Lets use RustDesk
+[Debug] Message time: 2:22 AM
+[Debug] Direction: received
+[Collected] [2:22 AM] (received) Lets use RustDesk
+[Debug] Processing row 5/7
+[Debug] Row bounds: [26,509][188,559]
+[Debug] Message text: Wait
+[Debug] Message time: 3:32 AM
+[Debug] Direction: received
+[Collected] [3:32 AM] (received) Wait
+[Debug] Processing row 6/7
+[Debug] Row bounds: [26,641][360,691]
+[Debug] Message text: I installed on phone?
+[Debug] Message time: 3:44 AM
+[Debug] Direction: received
+[Collected] [3:44 AM] (received) I installed on phone?
+[Debug] Processing row 7/7
+[Debug] Row bounds: [335,826][514,876]
+[Debug] Message text: yes.
+[Debug] Message time: 3:45 AM
+[Debug] Direction: sent
+[Collected] [3:45 AM] (sent) yes.
+[Debug] Scrolling down to load more messages...
+[Debug] Found 10 message rows in view.
+[Debug] Processing row 1/10
+[Debug] Row bounds: [26,120][454,195]
+[Debug] Message text: No find file of download folder in my phone
+[Debug] Message time: 4:03 AM
+[Debug] Direction: received
+[Collected] [4:03 AM] (received) No find file of download folder in my phone
+[Debug] Processing row 2/10
+[Debug] Row bounds: [366,211][514,261]
+[Debug] Message text: y
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) y
+[Debug] Processing row 3/10
+[Debug] Row bounds: [324,265][514,315]
+[Debug] Message text: okay,
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) okay,
+[Debug] Processing row 4/10
+[Debug] Row bounds: [252,319][514,369]
+[Debug] Message text: Just stop it.
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) Just stop it.
+[Debug] Processing row 5/10
+[Debug] Row bounds: [26,385][386,460]
+[Debug] Message text: Prefer, you show it in play store
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Prefer, you show it in play store
+[Debug] Processing row 6/10
+[Debug] Row bounds: [86,476][514,554]
+[Debug] Message text: I `m building code to do that task on pc. so lets stop it.
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) I `m building code to do that task on pc. so lets stop it.
+[Debug] Processing row 7/10
+[Debug] Row bounds: [26,570][338,620]
+[Debug] Message text: Than I download it
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Than I download it
+[Debug] Processing row 8/10
+[Debug] Row bounds: [86,636][514,742]
+[Debug] Message text: ok, If I can not do it here, I will send you message again so that we can try it at that time.
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) ok, If I can not do it here, I will send you message again so that we can try it at that time.
+[Debug] Processing row 9/10
+[Debug] Row bounds: [26,758][169,808]
+[Debug] Message text: Ok
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Ok
+[Debug] Processing row 10/10
+[Debug] Row bounds: [86,824][514,876]
+[Debug] Message text: and we got 50 USD from freelancer, it is our first money on freelancer.
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Scrolling down to load more messages...
+[Debug] Found 10 message rows in view.
+[Debug] Processing row 1/10
+[Debug] Row bounds: [86,120][514,144]
+[Debug] Message text: None
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Debug] Processing row 2/10
+[Debug] Row bounds: [127,148][514,225]
+[Debug] Message text: So on our paypal we have 74USD.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) So on our paypal we have 74USD.
+[Debug] Processing row 3/10
+[Debug] Row bounds: [180,229][514,306]
+[Debug] Message text: I hope you get 24 USD there.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) I hope you get 24 USD there.
+[Debug] Processing row 4/10
+[Debug] Row bounds: [26,322][199,372]
+[Debug] Message text: Ok.....
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Ok.....
+[Debug] Processing row 5/10
+[Debug] Row bounds: [26,376][198,426]
+[Debug] Message text: Great
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Great
+[Debug] Processing row 6/10
+[Debug] Row bounds: [159,442][514,492]
+[Debug] Message text: and I will use rest 50
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) and I will use rest 50
+[Debug] Processing row 7/10
+[Debug] Row bounds: [26,586][333,636]
+[Debug] Message text: Thank you
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Thank you
+[Debug] Processing row 8/10
+[Debug] Row bounds: [86,652][514,730]
+[Debug] Message text: So please withdraw 24 to your bank now.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) So please withdraw 24 to your bank now.
+[Debug] Processing row 9/10
+[Debug] Row bounds: [86,734][514,840]
+[Debug] Message text: and I will use that 50 for buy connects on upwork and also for other works.
+[Debug] Message time: 4:06 AM
+[Debug] Direction: received
+[Collected] [4:06 AM] (received) and I will use that 50 for buy connects on upwork and also for other works.
+[Debug] Processing row 10/10
+[Debug] Row bounds: [26,856][454,876]
+[Debug] Message text: Ok...I Will TF next time. I have class this time
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Scrolling down to load more messages...
+[Debug] Found 3 message rows in view.
+[Debug] Processing row 1/3
+[Debug] Row bounds: [351,136][514,186]
+[Debug] Message text: ok
+[Debug] Message time: 4:06 AM
+[Debug] Direction: sent
+[Collected] [4:06 AM] (sent) ok
+[Debug] Processing row 2/3
+[Debug] Row bounds: [303,805][514,855]
+[Debug] Message text: its ok.
+[Debug] Message time: 10:41 AM
+[Debug] Direction: sent
+[Collected] [10:41 AM] (sent) its ok.
+[Debug] Processing row 3/3
+[Debug] Row bounds: [26,871][366,876]
+[Debug] Message text: What code you build is work?
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Scrolling down to load more messages...
+[Debug] Found 10 message rows in view.
+[Debug] Processing row 1/10
+[Debug] Row bounds: [26,120][366,187]
+[Debug] Message text: What code you build is work?
+[Debug] Message time: 10:42 AM
+[Debug] Direction: received
+[Collected] [10:42 AM] (received) What code you build is work?
+[Debug] Processing row 2/10
+[Debug] Row bounds: [288,203][514,253]
+[Debug] Message text: not yet.
+[Debug] Message time: 10:42 AM
+[Debug] Direction: sent
+[Collected] [10:42 AM] (sent) not yet.
+[Debug] Processing row 3/10
+[Debug] Row bounds: [26,269][413,344]
+[Debug] Message text: Will you try anydesk phone again?
+[Debug] Message time: 10:43 AM
+[Debug] Direction: received
+[Collected] [10:43 AM] (received) Will you try anydesk phone again?
+[Debug] Processing row 4/10
+[Debug] Row bounds: [325,360][514,410]
+[Debug] Message text: yes.
+[Debug] Message time: 10:43 AM
+[Debug] Direction: sent
+[Collected] [10:43 AM] (sent) yes.
+[Debug] Processing row 5/10
+[Debug] Row bounds: [26,426][425,501]
+[Debug] Message text: Use it now, before I go to company
+[Debug] Message time: 10:43 AM
+[Debug] Direction: received
+[Collected] [10:43 AM] (received) Use it now, before I go to company
+[Debug] Processing row 6/10
+[Debug] Row bounds: [26,505][454,583]
+[Debug] Message text: Just morning I try anydesk phone in my PC, it is working
+[Debug] Message time: 10:44 AM
+[Debug] Direction: received
+[Collected] [10:44 AM] (received) Just morning I try anydesk phone in my PC, it is working
+[Debug] Processing row 7/10
+[Debug] Row bounds: [303,599][514,649]
+[Debug] Message text: Good.
+[Debug] Message time: 10:45 AM
+[Debug] Direction: sent
+[Collected] [10:45 AM] (sent) Good.
+[Debug] Processing row 8/10
+[Debug] Row bounds: [26,665][330,715]
+[Debug] Message text: You Will try now?
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) You Will try now?
+[Debug] Processing row 9/10
+[Debug] Row bounds: [325,731][514,781]
+[Debug] Message text: yes.
+[Debug] Message time: 10:45 AM
+[Debug] Direction: sent
+[Collected] [10:45 AM] (sent) yes.
+[Debug] Processing row 10/10
+[Debug] Row bounds: [196,785][514,835]
+[Debug] Message text: give me number
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) give me number
+[Debug] Scrolling down to load more messages...
+[Debug] Found 4 message rows in view.
+[Debug] Processing row 1/4
+[Debug] Row bounds: [26,208][377,647]
+[Debug] Message text: Hello there,
+
+I would like to share my address with you (339 970 971).
+
+AnyDesk is an easy to use Remote Desktop application and works without installation. You can download AnyDesk from:
+
+https://anydesk.com/
+
+Best
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) Hello there,
+
+I would like to share my address with you (339 970 971).
+
+AnyDesk is an easy to use Remote Desktop application and works without installation. You can download AnyDesk from:
+
+https://anydesk.com/
+
+Best
+[Debug] Processing row 2/4
+[Debug] Row bounds: [95,663][514,740]
+[Debug] Message text: please open anydesk on your phone.
+[Debug] Message time: 10:47 AM
+[Debug] Direction: received
+[Collected] [10:47 AM] (received) please open anydesk on your phone.
+[Debug] Processing row 3/4
+[Debug] Row bounds: [26,756][179,806]
+[Debug] Message text: Ok
+[Debug] Message time: 10:47 AM
+[Debug] Direction: received
+[Collected] [10:47 AM] (received) Ok
+[Debug] Processing row 4/4
+[Debug] Row bounds: [114,822][514,872]
+[Debug] Message text: please accept me again
+[Debug] Message time: 10:48 AM
+[Debug] Direction: received
+[Collected] [10:48 AM] (received) please accept me again
+[Debug] Scrolling down to load more messages...
+[Debug] Found 12 message rows in view.
+[Debug] Processing row 1/12
+[Debug] Row bounds: [114,120][514,151]
+[Debug] Message text: please accept me again
+[Debug] Message time: 10:48 AM
+[Debug] Direction: received
+[Debug] Processing row 2/12
+[Debug] Row bounds: [97,155][514,205]
+[Debug] Message text: problem while accessing.
+[Debug] Message time: 10:52 AM
+[Debug] Direction: received
+[Collected] [10:52 AM] (received) problem while accessing.
+[Debug] Processing row 3/12
+[Debug] Row bounds: [26,221][313,271]
+[Debug] Message text: You can't click?
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) You can't click?
+[Debug] Processing row 4/12
+[Debug] Row bounds: [325,287][514,337]
+[Debug] Message text: yes.
+[Debug] Message time: 10:53 AM
+[Debug] Direction: sent
+[Collected] [10:53 AM] (sent) yes.
+[Debug] Processing row 5/12
+[Debug] Row bounds: [142,341][514,391]
+[Debug] Message text: so I tried to reaccess
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) so I tried to reaccess
+[Debug] Processing row 6/12
+[Debug] Row bounds: [26,407][198,457]
+[Debug] Message text: Wait
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) Wait
+[Debug] Processing row 7/12
+[Debug] Row bounds: [26,461][246,511]
+[Debug] Message text: Try again
+[Debug] Message time: 10:55 AM
+[Debug] Direction: received
+[Collected] [10:55 AM] (received) Try again
+[Debug] Processing row 8/12
+[Debug] Row bounds: [91,527][514,577]
+[Debug] Message text: can not click anything yet.
+[Debug] Message time: 10:56 AM
+[Debug] Direction: received
+[Collected] [10:56 AM] (received) can not click anything yet.
+[Debug] Processing row 9/12
+[Debug] Row bounds: [26,593][341,643]
+[Debug] Message text: Wait I ask chatgpt
+[Debug] Message time: 10:56 AM
+[Debug] Direction: received
+[Collected] [10:56 AM] (received) Wait I ask chatgpt
+[Debug] Processing row 10/12
+[Debug] Row bounds: [26,647][423,697]
+[Debug] Message text: Please you connect again
+[Debug] Message time: 11:01 AM
+[Debug] Direction: received
+[Collected] [11:01 AM] (received) Please you connect again
+[Debug] Processing row 11/12
+[Debug] Row bounds: [335,713][514,763]
+[Debug] Message text: oh,
+[Debug] Message time: 11:07 AM
+[Debug] Direction: sent
+[Collected] [11:07 AM] (sent) oh,
+[Debug] Processing row 12/12
+[Debug] Row bounds: [86,767][514,873]
+[Debug] Message text: after connect several seconds, I can not control it again. perhaps, there is some problem.
+[Debug] Message time: 11:07 AM
+[Debug] Direction: received
+[Collected] [11:07 AM] (received) after connect several seconds, I can not control it again. perhaps, there is some problem.
+[Debug] Scrolling down to load more messages...
+[Debug] Found 6 message rows in view.
+[Debug] Processing row 1/6
+[Debug] Row bounds: [86,120][514,127]
+[Debug] Message text: after connect several seconds, I can not control it again. perhaps, there is some problem.
+[Debug] Message time: 11:07 AM
+[Debug] Direction: received
+[Debug] Processing row 2/6
+[Debug] Row bounds: [121,131][514,208]
+[Debug] Message text: anyway, Please do your work now.
+[Debug] Message time: 11:07 AM
+[Debug] Direction: received
+[Collected] [11:07 AM] (received) anyway, Please do your work now.
+[Debug] Processing row 3/6
+[Debug] Row bounds: [86,212][514,290]
+[Debug] Message text: I will do it by myself here, If I need you help, will let you know.
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) I will do it by myself here, If I need you help, will let you know.
+[Debug] Processing row 4/6
+[Debug] Row bounds: [186,294][514,371]
+[Debug] Message text: THank you for your support.
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) THank you for your support.
+[Debug] Processing row 5/6
+[Debug] Row bounds: [26,387][351,437]
+[Debug] Message text: Ok. I Will see again
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) Ok. I Will see again
+[Debug] Processing row 6/6
+[Debug] Row bounds: [26,441][279,491]
+[Debug] Message text: My pleasure
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) My pleasure
+[Debug] Scrolling down to load more messages...
+[Debug] Found 3 message rows in view.
+[Debug] Processing row 1/3
+[Debug] Row bounds: [26,135][351,185]
+[Debug] Message text: Ok. I Will see again
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Debug] Processing row 2/3
+[Debug] Row bounds: [26,189][279,239]
+[Debug] Message text: My pleasure
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Debug] Processing row 3/3
+[Debug] Row bounds: [341,818][514,868]
+[Debug] Message text: ok
+[Debug] Message time: 11:25 AM
+[Debug] Direction: sent
+[Collected] [11:25 AM] (sent) ok
+[Debug] Scrolling down to load more messages...
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\Jamie_chat_history.txt
+[*] Exporting chat for: +233 59 656 0242
+[Debug] Searching for contact: '233 59 656 0242'
+[OK] Chat opened for: +233 59 656 0242
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 2 dividers in view.
+[Debug] Divider found: 'July 13, 2025', bounds: [196,146][344,195]
+[✖] Found divider 'July 13, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: +61 417 383 605
+[Debug] Searching for contact: '61 417 383 605'
+[OK] Chat opened for: +61 417 383 605
+[Debug] Found 1 dividers on first screen.
+[Debug] First divider on screen: 'Wednesday'
+[✖] First divider is not 'Today'. No chat today for +61 417 383 605. Skipping.
+[*] Exporting chat for: +1 (469) 901-0575
+[Debug] Searching for contact: '1 469 9010575'
+[OK] Chat opened for: +1 (469) 901-0575
+[Debug] Found 1 dividers on first screen.
+[Debug] First divider on screen: 'July 31, 2025'
+[✖] First divider is not 'Today'. No chat today for +1 (469) 901-0575. Skipping.
+[*] Exporting chat for: Davide
+[Debug] Searching for contact: 'Davide'
+[OK] Chat opened for: Davide
+[Debug] Found 5 dividers on first screen.
+[Debug] First divider on screen: 'Today'
+[Debug] 'Today' divider found on first screen. Proceeding to collect messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 2 message rows in view.
+[Debug] Processing row 1/2
+[Debug] Row bounds: [26,331][454,409]
+[Debug] Message text: 0x930370374BB7361FFB9e4C4e7EF61524e1dEF5ed
+[Debug] Message time: 6:17 PM
+[Debug] Direction: received
+[Collected] [6:17 PM] (received) 0x930370374BB7361FFB9e4C4e7EF61524e1dEF5ed
+[Debug] Processing row 2/2
+[Debug] Row bounds: [26,818][169,868]
+[Debug] Message text: hi
+[Debug] Message time: 10:58 AM
+[Debug] Direction: received
+[Collected] [10:58 AM] (received) hi
+[Debug] Scrolling down to load more messages...
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\Davide_chat_history.txt
+[*] Exporting chat for: +971 55 567 4565
+[Debug] Searching for contact: '971 55 567 4565'
+[OK] Chat opened for: +971 55 567 4565
+[Debug] Found 1 dividers on first screen.
+[Debug] First divider on screen: 'Today'
+[Debug] 'Today' divider found on first screen. Proceeding to collect messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 9 message rows in view.
+[Debug] Processing row 1/9
+[Debug] Row bounds: [26,129][347,179]
+[Debug] Message text: hello good morning
+[Debug] Message time: 8:08 AM
+[Debug] Direction: received
+[Collected] [8:08 AM] (received) hello good morning
+[Debug] Processing row 2/9
+[Debug] Row bounds: [26,183][374,233]
+[Debug] Message text: what are the updates/
+[Debug] Message time: 8:08 AM
+[Debug] Direction: received
+[Collected] [8:08 AM] (received) what are the updates/
+[Debug] Processing row 3/9
+[Debug] Row bounds: [316,304][514,354]
+[Debug] Message text: hello
+[Debug] Message time: 12:33 PM
+[Debug] Direction: sent
+[Collected] [12:33 PM] (sent) hello
+[Debug] Processing row 4/9
+[Debug] Row bounds: [86,358][514,492]
+[Debug] Message text: I almost finished two tasks and can send you video file within this evening or tomorrow morning at least.
+[Debug] Message time: 12:36 PM
+[Debug] Direction: received
+[Collected] [12:36 PM] (received) I almost finished two tasks and can send you video file within this evening or tomorrow morning at least.
+[Debug] Processing row 5/9
+[Debug] Row bounds: [26,508][168,558]
+[Debug] Message text: Ok
+[Debug] Message time: 1:35 PM
+[Debug] Direction: received
+[Collected] [1:35 PM] (received) Ok
+[Debug] Processing row 6/9
+[Debug] Row bounds: [326,574][514,624]
+[Debug] Message text: hello
+[Debug] Message time: 4:17 PM
+[Debug] Direction: sent
+[Collected] [4:17 PM] (sent) hello
+[Debug] Processing row 7/9
+[Debug] Row bounds: [174,628][514,705]
+[Debug] Message text: I finished building both tools.
+[Debug] Message time: 4:17 PM
+[Debug] Direction: received
+[Collected] [4:17 PM] (received) I finished building both tools.
+[Debug] Processing row 8/9
+[Debug] Row bounds: [154,709][514,786]
+[Debug] Message text: and already tested it on my pc.
+[Debug] Message time: 4:17 PM
+[Debug] Direction: received
+[Collected] [4:17 PM] (received) and already tested it on my pc.
+[Debug] Processing row 9/9
+[Debug] Row bounds: [86,790][514,868]
+[Debug] Message text: Now, when you have time hope to test it on your side.
+[Debug] Message time: 4:17 PM
+[Debug] Direction: received
+[Collected] [4:17 PM] (received) Now, when you have time hope to test it on your side.
+[Debug] Scrolling down to load more messages...
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\+971 55 567 4565_chat_history.txt
+[*] Exporting chat for: Billy klein
+[Debug] Searching for contact: 'Billy klein'
+[*] Exporting chat for: Rofayl Saadat
+[Debug] Searching for contact: 'Rofayl Saadat'
+[OK] Chat opened for: Rofayl Saadat
+[Debug] Found 2 dividers on first screen.
+[Debug] First divider on screen: 'August 6, 2025'
+[✖] First divider is not 'Today'. No chat today for Rofayl Saadat. Skipping.
+[*] Exporting chat for: Ben Mose
+[Debug] Searching for contact: 'Ben Mose'
+[OK] Chat opened for: Ben Mose
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 2 dividers in view.
+[Debug] Divider found: 'July 31, 2025', bounds: [196,573][344,622]
+[✖] Found divider 'July 31, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: +61 417 383 605
+[Debug] Searching for contact: '61 417 383 605'
+[OK] Chat opened for: +61 417 383 605
+[Debug] Found 1 dividers on first screen.
+[Debug] First divider on screen: 'Wednesday'
+[✖] First divider is not 'Today'. No chat today for +61 417 383 605. Skipping.
+[*] Exporting chat for: Imadeldin Ahmed
+[Debug] Searching for contact: 'Imadeldin Ahmed'
+[OK] Chat opened for: Imadeldin Ahmed
+[Debug] Found 1 dividers on first screen.
+[Debug] First divider on screen: 'August 14, 2025'
+[✖] First divider is not 'Today'. No chat today for Imadeldin Ahmed. Skipping.
+[*] Exporting chat for: Collin Brown
+[Debug] Searching for contact: 'Collin Brown'
+[OK] Chat opened for: Collin Brown
+[Debug] Found 4 dividers on first screen.
+[Debug] First divider on screen: 'August 14, 2025'
+[✖] First divider is not 'Today'. No chat today for Collin Brown. Skipping.
+[*] Exporting chat for: Billy klein
+[Debug] Searching for contact: 'Billy klein'
+[OK] Chat opened for: Billy klein
+[Debug] Found 1 dividers on first screen.
+[Debug] First divider on screen: 'Saturday'
+[✖] First divider is not 'Today'. No chat today for Billy klein. Skipping.
+[*] Exporting chat for: Bharath vadde
+[Debug] Searching for contact: 'Bharath vadde'
+[OK] Chat opened for: Bharath vadde
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'Yesterday', bounds: [212,518][328,567]
+[✖] Found divider 'Yesterday' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: +1 (858) 241-1222
+[Debug] Searching for contact: '1 858 2411222'
+[OK] Chat opened for: +1 (858) 241-1222
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 2 dividers in view.
+[Debug] Divider found: 'July 22, 2025', bounds: [196,691][344,740]
+[✖] Found divider 'July 22, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: Jamie
+[Debug] Searching for contact: 'Jamie'
+[OK] Chat opened for: Jamie
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'Today', bounds: [228,479][311,528]
+[Debug] Today divider found! Collecting this screen's messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 4 message rows in view.
+[Debug] Processing row 1/4
+[Debug] Row bounds: [319,537][514,587]
+[Debug] Message text: hello.
+[Debug] Message time: 1:46 AM
+[Debug] Direction: sent
+[Collected] [1:46 AM] (sent) hello.
+[Debug] Processing row 2/4
+[Debug] Row bounds: [219,591][514,641]
+[Debug] Message text: Good morning.
+[Debug] Message time: 1:46 AM
+[Debug] Direction: received
+[Collected] [1:46 AM] (received) Good morning.
+[Debug] Processing row 3/4
+[Debug] Row bounds: [106,645][514,695]
+[Debug] Message text: Your pc is turned of fnow.
+[Debug] Message time: 1:47 AM
+[Debug] Direction: received
+[Collected] [1:47 AM] (received) Your pc is turned of fnow.
+[Debug] Processing row 4/4
+[Debug] Row bounds: [180,699][514,749]
+[Debug] Message text: Lets use RustDesk
+[Debug] Message time: 2:22 AM
+[Debug] Direction: received
+[Collected] [2:22 AM] (received) Lets use RustDesk
+[Debug] Scrolling down to load more messages...
+[Debug] Found 9 message rows in view.
+[Debug] Processing row 1/9
+[Debug] Row bounds: [26,128][188,178]
+[Debug] Message text: Wait
+[Debug] Message time: 3:32 AM
+[Debug] Direction: received
+[Collected] [3:32 AM] (received) Wait
+[Debug] Processing row 2/9
+[Debug] Row bounds: [26,260][360,310]
+[Debug] Message text: I installed on phone?
+[Debug] Message time: 3:44 AM
+[Debug] Direction: received
+[Collected] [3:44 AM] (received) I installed on phone?
+[Debug] Processing row 3/9
+[Debug] Row bounds: [335,445][514,495]
+[Debug] Message text: yes.
+[Debug] Message time: 3:45 AM
+[Debug] Direction: sent
+[Collected] [3:45 AM] (sent) yes.
+[Debug] Processing row 4/9
+[Debug] Row bounds: [26,511][191,561]
+[Debug] Message text: Jack
+[Debug] Message time: 4:03 AM
+[Debug] Direction: received
+[Collected] [4:03 AM] (received) Jack
+[Debug] Processing row 5/9
+[Debug] Row bounds: [26,565][454,643]
+[Debug] Message text: No find file of download folder in my phone
+[Debug] Message time: 4:03 AM
+[Debug] Direction: received
+[Collected] [4:03 AM] (received) No find file of download folder in my phone
+[Debug] Processing row 6/9
+[Debug] Row bounds: [366,659][514,709]
+[Debug] Message text: y
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) y
+[Debug] Processing row 7/9
+[Debug] Row bounds: [324,713][514,763]
+[Debug] Message text: okay,
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) okay,
+[Debug] Processing row 8/9
+[Debug] Row bounds: [252,767][514,817]
+[Debug] Message text: Just stop it.
+[Debug] Message time: 4:03 AM
+[Debug] Direction: sent
+[Collected] [4:03 AM] (sent) Just stop it.
+[Debug] Processing row 9/9
+[Debug] Row bounds: [26,833][386,876]
+[Debug] Message text: Prefer, you show it in play store
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Scrolling down to load more messages...
+[Debug] Found 10 message rows in view.
+[Debug] Processing row 1/10
+[Debug] Row bounds: [86,120][514,134]
+[Debug] Message text: I `m building code to do that task on pc. so lets stop it.
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) I `m building code to do that task on pc. so lets stop it.
+[Debug] Processing row 2/10
+[Debug] Row bounds: [26,150][338,200]
+[Debug] Message text: Than I download it
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Than I download it
+[Debug] Processing row 3/10
+[Debug] Row bounds: [86,216][514,322]
+[Debug] Message text: ok, If I can not do it here, I will send you message again so that we can try it at that time.
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) ok, If I can not do it here, I will send you message again so that we can try it at that time.
+[Debug] Processing row 4/10
+[Debug] Row bounds: [26,338][169,388]
+[Debug] Message text: Ok
+[Debug] Message time: 4:04 AM
+[Debug] Direction: received
+[Collected] [4:04 AM] (received) Ok
+[Debug] Processing row 5/10
+[Debug] Row bounds: [86,404][514,509]
+[Debug] Message text: and we got 50 USD from freelancer, it is our first money on freelancer.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) and we got 50 USD from freelancer, it is our first money on freelancer.
+[Debug] Processing row 6/10
+[Debug] Row bounds: [127,513][514,590]
+[Debug] Message text: So on our paypal we have 74USD.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) So on our paypal we have 74USD.
+[Debug] Processing row 7/10
+[Debug] Row bounds: [180,594][514,671]
+[Debug] Message text: I hope you get 24 USD there.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) I hope you get 24 USD there.
+[Debug] Processing row 8/10
+[Debug] Row bounds: [26,687][199,737]
+[Debug] Message text: Ok.....
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Ok.....
+[Debug] Processing row 9/10
+[Debug] Row bounds: [26,741][198,791]
+[Debug] Message text: Great
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) Great
+[Debug] Processing row 10/10
+[Debug] Row bounds: [159,807][514,857]
+[Debug] Message text: and I will use rest 50
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) and I will use rest 50
+[Debug] Scrolling down to load more messages...
+[Debug] Found 5 message rows in view.
+[Debug] Processing row 1/5
+[Debug] Row bounds: [26,120][333,123]
+[Debug] Message text: None
+[Debug] Message time: None
+[Debug] Direction: received
+[Debug] Processing row 2/5
+[Debug] Row bounds: [86,139][514,217]
+[Debug] Message text: So please withdraw 24 to your bank now.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) So please withdraw 24 to your bank now.
+[Debug] Processing row 3/5
+[Debug] Row bounds: [86,221][514,327]
+[Debug] Message text: and I will use that 50 for buy connects on upwork and also for other works.
+[Debug] Message time: 4:05 AM
+[Debug] Direction: received
+[Collected] [4:05 AM] (received) and I will use that 50 for buy connects on upwork and also for other works.
+[Debug] Processing row 4/5
+[Debug] Row bounds: [26,343][454,421]
+[Debug] Message text: Ok...I Will TF next time. I have class this time
+[Debug] Message time: 4:06 AM
+[Debug] Direction: received
+[Collected] [4:06 AM] (received) Ok...I Will TF next time. I have class this time
+[Debug] Processing row 5/5
+[Debug] Row bounds: [351,437][514,487]
+[Debug] Message text: ok
+[Debug] Message time: 4:06 AM
+[Debug] Direction: sent
+[Collected] [4:06 AM] (sent) ok
+[Debug] Scrolling down to load more messages...
+[Debug] Found 8 message rows in view.
+[Debug] Processing row 1/8
+[Debug] Row bounds: [303,280][514,330]
+[Debug] Message text: its ok.
+[Debug] Message time: 10:41 AM
+[Debug] Direction: sent
+[Collected] [10:41 AM] (sent) its ok.
+[Debug] Processing row 2/8
+[Debug] Row bounds: [26,346][366,421]
+[Debug] Message text: What code you build is work?
+[Debug] Message time: 10:42 AM
+[Debug] Direction: received
+[Collected] [10:42 AM] (received) What code you build is work?
+[Debug] Processing row 3/8
+[Debug] Row bounds: [288,437][514,487]
+[Debug] Message text: not yet.
+[Debug] Message time: 10:42 AM
+[Debug] Direction: sent
+[Collected] [10:42 AM] (sent) not yet.
+[Debug] Processing row 4/8
+[Debug] Row bounds: [26,503][413,578]
+[Debug] Message text: Will you try anydesk phone again?
+[Debug] Message time: 10:43 AM
+[Debug] Direction: received
+[Collected] [10:43 AM] (received) Will you try anydesk phone again?
+[Debug] Processing row 5/8
+[Debug] Row bounds: [325,594][514,644]
+[Debug] Message text: yes.
+[Debug] Message time: 10:43 AM
+[Debug] Direction: sent
+[Collected] [10:43 AM] (sent) yes.
+[Debug] Processing row 6/8
+[Debug] Row bounds: [26,660][425,735]
+[Debug] Message text: Use it now, before I go to company
+[Debug] Message time: 10:43 AM
+[Debug] Direction: received
+[Collected] [10:43 AM] (received) Use it now, before I go to company
+[Debug] Processing row 7/8
+[Debug] Row bounds: [26,739][454,817]
+[Debug] Message text: Just morning I try anydesk phone in my PC, it is working
+[Debug] Message time: 10:44 AM
+[Debug] Direction: received
+[Collected] [10:44 AM] (received) Just morning I try anydesk phone in my PC, it is working
+[Debug] Processing row 8/8
+[Debug] Row bounds: [303,833][514,876]
+[Debug] Message text: Good.
+[Debug] Message time: 10:45 AM
+[Debug] Direction: sent
+[Collected] [10:45 AM] (sent) Good.
+[Debug] Scrolling down to load more messages...
+[Debug] Found 5 message rows in view.
+[Debug] Processing row 1/5
+[Debug] Row bounds: [303,120][514,122]
+[Debug] Message text: None
+[Debug] Message time: None
+[Debug] Direction: sent
+[Debug] Processing row 2/5
+[Debug] Row bounds: [26,138][330,188]
+[Debug] Message text: You Will try now?
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) You Will try now?
+[Debug] Processing row 3/5
+[Debug] Row bounds: [325,204][514,254]
+[Debug] Message text: yes.
+[Debug] Message time: 10:45 AM
+[Debug] Direction: sent
+[Collected] [10:45 AM] (sent) yes.
+[Debug] Processing row 4/5
+[Debug] Row bounds: [196,258][514,308]
+[Debug] Message text: give me number
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) give me number
+[Debug] Processing row 5/5
+[Debug] Row bounds: [26,456][377,876]
+[Debug] Message text: Hello there,
+
+I would like to share my address with you (339 970 971).
+
+AnyDesk is an easy to use Remote Desktop application and works without installation. You can download AnyDesk from:
+
+https://anydesk.com/
+
+Best
+[Debug] Message time: 10:45 AM
+[Debug] Direction: received
+[Collected] [10:45 AM] (received) Hello there,
+
+I would like to share my address with you (339 970 971).
+
+AnyDesk is an easy to use Remote Desktop application and works without installation. You can download AnyDesk from:
+
+https://anydesk.com/
+
+Best
+[Debug] Scrolling down to load more messages...
+[Debug] Found 12 message rows in view.
+[Debug] Processing row 1/12
+[Debug] Row bounds: [95,120][514,182]
+[Debug] Message text: please open anydesk on your phone.
+[Debug] Message time: 10:47 AM
+[Debug] Direction: received
+[Collected] [10:47 AM] (received) please open anydesk on your phone.
+[Debug] Processing row 2/12
+[Debug] Row bounds: [26,198][179,248]
+[Debug] Message text: Ok
+[Debug] Message time: 10:47 AM
+[Debug] Direction: received
+[Collected] [10:47 AM] (received) Ok
+[Debug] Processing row 3/12
+[Debug] Row bounds: [114,264][514,314]
+[Debug] Message text: please accept me again
+[Debug] Message time: 10:48 AM
+[Debug] Direction: received
+[Collected] [10:48 AM] (received) please accept me again
+[Debug] Processing row 4/12
+[Debug] Row bounds: [97,318][514,368]
+[Debug] Message text: problem while accessing.
+[Debug] Message time: 10:52 AM
+[Debug] Direction: received
+[Collected] [10:52 AM] (received) problem while accessing.
+[Debug] Processing row 5/12
+[Debug] Row bounds: [26,384][313,434]
+[Debug] Message text: You can't click?
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) You can't click?
+[Debug] Processing row 6/12
+[Debug] Row bounds: [325,450][514,500]
+[Debug] Message text: yes.
+[Debug] Message time: 10:53 AM
+[Debug] Direction: sent
+[Collected] [10:53 AM] (sent) yes.
+[Debug] Processing row 7/12
+[Debug] Row bounds: [142,504][514,554]
+[Debug] Message text: so I tried to reaccess
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) so I tried to reaccess
+[Debug] Processing row 8/12
+[Debug] Row bounds: [26,570][198,620]
+[Debug] Message text: Wait
+[Debug] Message time: 10:53 AM
+[Debug] Direction: received
+[Collected] [10:53 AM] (received) Wait
+[Debug] Processing row 9/12
+[Debug] Row bounds: [26,624][246,674]
+[Debug] Message text: Try again
+[Debug] Message time: 10:55 AM
+[Debug] Direction: received
+[Collected] [10:55 AM] (received) Try again
+[Debug] Processing row 10/12
+[Debug] Row bounds: [91,690][514,740]
+[Debug] Message text: can not click anything yet.
+[Debug] Message time: 10:56 AM
+[Debug] Direction: received
+[Collected] [10:56 AM] (received) can not click anything yet.
+[Debug] Processing row 11/12
+[Debug] Row bounds: [26,756][341,806]
+[Debug] Message text: Wait I ask chatgpt
+[Debug] Message time: 10:56 AM
+[Debug] Direction: received
+[Collected] [10:56 AM] (received) Wait I ask chatgpt
+[Debug] Processing row 12/12
+[Debug] Row bounds: [26,810][423,860]
+[Debug] Message text: Please you connect again
+[Debug] Message time: 11:01 AM
+[Debug] Direction: received
+[Collected] [11:01 AM] (received) Please you connect again
+[Debug] Scrolling down to load more messages...
+[Debug] Found 7 message rows in view.
+[Debug] Processing row 1/7
+[Debug] Row bounds: [335,132][514,182]
+[Debug] Message text: oh,
+[Debug] Message time: 11:07 AM
+[Debug] Direction: sent
+[Collected] [11:07 AM] (sent) oh,
+[Debug] Processing row 2/7
+[Debug] Row bounds: [86,186][514,292]
+[Debug] Message text: after connect several seconds, I can not control it again. perhaps, there is some problem.
+[Debug] Message time: 11:07 AM
+[Debug] Direction: received
+[Collected] [11:07 AM] (received) after connect several seconds, I can not control it again. perhaps, there is some problem.
+[Debug] Processing row 3/7
+[Debug] Row bounds: [121,296][514,373]
+[Debug] Message text: anyway, Please do your work now.
+[Debug] Message time: 11:07 AM
+[Debug] Direction: received
+[Collected] [11:07 AM] (received) anyway, Please do your work now.
+[Debug] Processing row 4/7
+[Debug] Row bounds: [86,377][514,455]
+[Debug] Message text: I will do it by myself here, If I need you help, will let you know.
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) I will do it by myself here, If I need you help, will let you know.
+[Debug] Processing row 5/7
+[Debug] Row bounds: [186,459][514,536]
+[Debug] Message text: THank you for your support.
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) THank you for your support.
+[Debug] Processing row 6/7
+[Debug] Row bounds: [26,552][351,602]
+[Debug] Message text: Ok. I Will see again
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) Ok. I Will see again
+[Debug] Processing row 7/7
+[Debug] Row bounds: [26,606][279,656]
+[Debug] Message text: My pleasure
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Collected] [11:08 AM] (received) My pleasure
+[Debug] Scrolling down to load more messages...
+[Debug] Found 3 message rows in view.
+[Debug] Processing row 1/3
+[Debug] Row bounds: [26,124][351,174]
+[Debug] Message text: Ok. I Will see again
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Debug] Processing row 2/3
+[Debug] Row bounds: [26,178][279,228]
+[Debug] Message text: My pleasure
+[Debug] Message time: 11:08 AM
+[Debug] Direction: received
+[Debug] Processing row 3/3
+[Debug] Row bounds: [341,818][514,868]
+[Debug] Message text: ok
+[Debug] Message time: 11:25 AM
+[Debug] Direction: sent
+[Collected] [11:25 AM] (sent) ok
+[Debug] Scrolling down to load more messages...
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\Jamie_chat_history.txt
+[*] Exporting chat for: Davide
+[Debug] Searching for contact: 'Davide'
+[OK] Chat opened for: Davide
+[Debug] Found 5 dividers on first screen.
+[Debug] First divider on screen: 'Today'
+[Debug] 'Today' divider found on first screen. Proceeding to collect messages.
+[Phase 2] Collecting messages from Today onwards...
+[Debug] Found 2 message rows in view.
+[Debug] Processing row 1/2
+[Debug] Row bounds: [26,331][454,409]
+[Debug] Message text: 0x930370374BB7361FFB9e4C4e7EF61524e1dEF5ed
+[Debug] Message time: 6:17 PM
+[Debug] Direction: received
+[Collected] [6:17 PM] (received) 0x930370374BB7361FFB9e4C4e7EF61524e1dEF5ed
+[Debug] Processing row 2/2
+[Debug] Row bounds: [26,818][169,868]
+[Debug] Message text: hi
+[Debug] Message time: 10:58 AM
+[Debug] Direction: received
+[Collected] [10:58 AM] (received) hi
+[Debug] Scrolling down to load more messages...
+[Debug] XML identical to previous. Reached bottom of chat.
+[✓] Saved chat history to C:\whatsapp_exports\Davide_chat_history.txt
+[*] Exporting chat for: +1 (240) 731-5766
+[Debug] Searching for contact: '1 240 7315766'
+[OK] Chat opened for: +1 (240) 731-5766
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'August 5, 2025', bounds: [188,125][351,174]
+[✖] Found divider 'August 5, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: +1 (469) 901-0575
+[Debug] Searching for contact: '1 469 9010575'
+[OK] Chat opened for: +1 (469) 901-0575
+[Debug] Found 1 dividers on first screen.
+[Debug] First divider on screen: 'July 31, 2025'
+[✖] First divider is not 'Today'. No chat today for +1 (469) 901-0575. Skipping.
+[*] Exporting chat for: +233 59 656 0242
+[Debug] Searching for contact: '233 59 656 0242'
+[OK] Chat opened for: +233 59 656 0242
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 2 dividers in view.
+[Debug] Divider found: 'July 13, 2025', bounds: [196,120][344,139]
+[✖] Found divider 'July 13, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: +254 710 901946
+[Debug] Searching for contact: '254 710 901946'
+[OK] Chat opened for: +254 710 901946
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'August 7, 2025', bounds: [188,812][351,861]
+[✖] Found divider 'August 7, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: Joe Marsilla
+[Debug] Searching for contact: 'Joe Marsilla'
+[OK] Chat opened for: Joe Marsilla
+[Debug] Found 2 dividers on first screen.
+[Debug] First divider on screen: 'July 9, 2025'
+[✖] First divider is not 'Today'. No chat today for Joe Marsilla. Skipping.
+[*] Exporting chat for: +971 55 567 4565
+[Debug] Searching for contact: '971 55 567 4565'
+[OK] Chat opened for: +971 55 567 4565
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 3 dividers in view.
+[Debug] Divider found: 'Saturday', bounds: [216,142][323,191]
+[✖] Found divider 'Saturday' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: Rofayl Saadat
+[Debug] Searching for contact: 'Rofayl Saadat'
+[OK] Chat opened for: Rofayl Saadat
+[Debug] Found 2 dividers on first screen.
+[Debug] First divider on screen: 'August 6, 2025'
+[✖] First divider is not 'Today'. No chat today for Rofayl Saadat. Skipping.
+[*] Exporting chat for: +1 (240) 731-5766
+[Debug] Searching for contact: '1 240 7315766'
+[OK] Chat opened for: +1 (240) 731-5766
+[*] Exporting chat for: +1 (858) 241-1222
+[Debug] Searching for contact: '1 858 2411222'
+[OK] Chat opened for: +1 (858) 241-1222
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 2 dividers in view.
+[Debug] Divider found: 'July 22, 2025', bounds: [196,678][344,727]
+[✖] Found divider 'July 22, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: +233 59 656 0242
+[Debug] Searching for contact: '233 59 656 0242'
+[OK] Chat opened for: +233 59 656 0242
+[Debug] Found 0 dividers on first screen.
+[Debug] No dividers on first screen. Will scroll up to search for Today divider.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 0 dividers in view.
+[Debug] Scrolled up to search for Today divider...
+[Debug] Found 1 dividers in view.
+[Debug] Divider found: 'July 14, 2025', bounds: [196,286][344,335]
+[✖] Found divider 'July 14, 2025' before 'Today'. No chat today. Skipping contact.
+[*] Exporting chat for: +1 (469) 901-0575
+[Debug] Searching for contact: '1 469 9010575'
