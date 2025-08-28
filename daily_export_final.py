@@ -503,7 +503,7 @@ def main():
     for contact in contacts:
         export_chat_without_media(contact)
         close_whatsapp()
-        time.sleep(2)  # Optional wait before restarting
+        time.sleep(2) 
         
         # Relaunch WhatsApp for the next contact
         launch_whatsapp()

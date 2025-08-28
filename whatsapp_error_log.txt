@@ -1,0 +1,2443 @@
+Billy klein - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
++971 55 567 4565 - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Collin Brown - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Billy klein - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
++971 55 567 4565 - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Collin Brown - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Billy klein - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
++971 55 567 4565 - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Collin Brown - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Billy klein - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Jamie - Could not extract a message: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff631754b71]
+	(No symbol) [0x0x7ff6317f19cb]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
++971 55 567 4565 - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Collin Brown - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Billy klein - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Jamie - Could not extract a message: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff631754b71]
+	(No symbol) [0x0x7ff6317f19cb]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
++971 55 567 4565 - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Collin Brown - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Billy klein - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Jamie - Could not extract a message: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff631754b71]
+	(No symbol) [0x0x7ff6317f19cb]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
++971 55 567 4565 - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Collin Brown - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
++1 (240) 731-5766 - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Jamie - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Collin Brown - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
++1 (240) 731-5766 - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Jamie - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+Collin Brown - Failed to extract messages: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+--- Extracting messages for +971 55 567 4565 ---
+--- Extracting messages for +1 (240) 731-5766 ---
++1 (240) 731-5766 - Search failed on attempt 1: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+--- Extracting messages for Billy klein ---
+Billy klein - Search failed on attempt 1: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+--- Extracting messages for Jamie ---
+Jamie - Search failed on attempt 1: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+--- Extracting messages for Imadeldin Ahmed ---
+Imadeldin Ahmed - Search failed on attempt 1: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+--- Extracting messages for Collin Brown ---
+Collin Brown - Search failed on attempt 1: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.154); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff631996f95+76917]
+	GetHandleVerifier [0x0x7ff631996ff0+77008]
+	(No symbol) [0x0x7ff631749dea]
+	(No symbol) [0x0x7ff631751789]
+	(No symbol) [0x0x7ff63175482c]
+	(No symbol) [0x0x7ff6317548ff]
+	(No symbol) [0x0x7ff6317a117a]
+	(No symbol) [0x0x7ff6317a1247]
+	(No symbol) [0x0x7ff631796abc]
+	(No symbol) [0x0x7ff6317c846a]
+	(No symbol) [0x0x7ff631792c16]
+	(No symbol) [0x0x7ff6317c8680]
+	(No symbol) [0x0x7ff6317f065c]
+	(No symbol) [0x0x7ff6317c8243]
+	(No symbol) [0x0x7ff631791431]
+	(No symbol) [0x0x7ff6317921c3]
+	GetHandleVerifier [0x0x7ff631c6d2cd+3051437]
+	GetHandleVerifier [0x0x7ff631c67923+3028483]
+	GetHandleVerifier [0x0x7ff631c858bd+3151261]
+	GetHandleVerifier [0x0x7ff6319b185e+185662]
+	GetHandleVerifier [0x0x7ff6319b971f+218111]
+	GetHandleVerifier [0x0x7ff63199fb14+112628]
+	GetHandleVerifier [0x0x7ff63199fcc9+113065]
+	GetHandleVerifier [0x0x7ff631986c98+10616]
+	BaseThreadInitThunk [0x0x7ff8747a7374+20]
+	RtlUserThreadStart [0x0x7ff87529cc91+33]
+
+--- Extracting messages for Billy klein ---
+--- Extracting messages for +971 55 567 4565 ---
+--- Extracting messages for +1 (240) 731-5766 ---
+--- Extracting messages for Jamie ---
+--- Extracting messages for Imadeldin Ahmed ---
+--- Extracting messages for Collin Brown ---
+--- Extracting messages for Collin Brown ---
+--- Extracting messages for +971 55 567 4565 ---
+--- Extracting messages for Billy klein ---
+--- Extracting messages for +1 (240) 731-5766 ---
+--- Extracting messages for Jamie ---
+--- Extracting messages for Imadeldin Ahmed ---
+--- Extracting messages for Collin Brown ---
+Error in scroll_until_today: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183e5f15]
+	(No symbol) [0x0x7ff71840abf4]
+	(No symbol) [0x0x7ff71847fa85]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Collin Brown - No 'Today' separator found
+Collin Brown - Failed to extract messages: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +971 55 567 4565 ---
++971 55 567 4565 - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
++971 55 567 4565 - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Billy klein ---
+Billy klein - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Billy klein - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +1 (240) 731-5766 ---
++1 (240) 731-5766 - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
++1 (240) 731-5766 - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Jamie ---
+Jamie - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Jamie - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Imadeldin Ahmed ---
+Imadeldin Ahmed - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Imadeldin Ahmed - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Jamie ---
+--- Extracting messages for Collin Brown ---
+Error in scroll_until_today: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183e5f15]
+	(No symbol) [0x0x7ff71840abf4]
+	(No symbol) [0x0x7ff71847fa85]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Collin Brown - No 'Today' separator found
+Collin Brown - Failed to extract messages: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +971 55 567 4565 ---
++971 55 567 4565 - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
++971 55 567 4565 - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Billy klein ---
+Billy klein - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Billy klein - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +1 (240) 731-5766 ---
++1 (240) 731-5766 - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
++1 (240) 731-5766 - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Imadeldin Ahmed ---
+Imadeldin Ahmed - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Imadeldin Ahmed - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Jamie ---
+--- Extracting messages for Collin Brown ---
+Collin Brown - Cancel search button failed: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183e5f15]
+	(No symbol) [0x0x7ff71840abf4]
+	(No symbol) [0x0x7ff71847fa85]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Collin Brown - No 'Today' separator found
+Collin Brown - Failed to extract messages: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +971 55 567 4565 ---
++971 55 567 4565 - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
++971 55 567 4565 - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Billy klein ---
+Billy klein - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Billy klein - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +1 (240) 731-5766 ---
++1 (240) 731-5766 - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
++1 (240) 731-5766 - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Imadeldin Ahmed ---
+Imadeldin Ahmed - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Imadeldin Ahmed - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +971 55 567 4565 ---
+--- Extracting messages for Jamie ---
+--- Extracting messages for Collin Brown ---
+--- Extracting messages for Billy klein ---
+Billy klein - No 'Today' separator found
+Billy klein - Failed to extract messages: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +1 (240) 731-5766 ---
++1 (240) 731-5766 - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
++1 (240) 731-5766 - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Imadeldin Ahmed ---
+Imadeldin Ahmed - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Imadeldin Ahmed - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +971 55 567 4565 ---
+--- Extracting messages for Jamie ---
+--- Extracting messages for Collin Brown ---
+--- Extracting messages for Billy klein ---
+--- Extracting messages for +1 (240) 731-5766 ---
++1 (240) 731-5766 - Search failed on attempt 1: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183e5f15]
+	(No symbol) [0x0x7ff71840abf4]
+	(No symbol) [0x0x7ff71847fa85]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
++1 (240) 731-5766 - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Imadeldin Ahmed ---
+Imadeldin Ahmed - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Imadeldin Ahmed - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +971 55 567 4565 ---
+--- Extracting messages for Jamie ---
+Jamie - Could not jump to today
+Jamie - Failed to extract messages: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Collin Brown ---
+Collin Brown - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Collin Brown - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Billy klein ---
+Billy klein - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Billy klein - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +1 (240) 731-5766 ---
++1 (240) 731-5766 - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
++1 (240) 731-5766 - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Imadeldin Ahmed ---
+Imadeldin Ahmed - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Imadeldin Ahmed - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +971 55 567 4565 ---
+--- Extracting messages for Jamie ---
+--- Extracting messages for Collin Brown ---
+--- Extracting messages for Billy klein ---
+--- Extracting messages for +1 (240) 731-5766 ---
+--- Extracting messages for Imadeldin Ahmed ---
+--- Extracting messages for +971 55 567 4565 ---
++971 55 567 4565 - Could not jump to today
+--- Extracting messages for Jamie ---
+Jamie - Could not jump to today
+--- Extracting messages for Collin Brown ---
+Collin Brown - Could not jump to today
+--- Extracting messages for Billy klein ---
+Billy klein - Could not jump to today
+--- Extracting messages for +1 (240) 731-5766 ---
++1 (240) 731-5766 - Could not jump to today
+--- Extracting messages for Imadeldin Ahmed ---
+Imadeldin Ahmed - Could not jump to today
+--- Extracting messages for +971 55 567 4565 ---
++971 55 567 4565 - Could not jump to today
+--- Extracting messages for Jamie ---
+Jamie - Could not jump to today
+--- Extracting messages for Collin Brown ---
+Collin Brown - Could not jump to today
+--- Extracting messages for Billy klein ---
+Billy klein - Could not jump to today
+--- Extracting messages for +1 (240) 731-5766 ---
++1 (240) 731-5766 - Could not jump to today
+--- Extracting messages for Imadeldin Ahmed ---
+Imadeldin Ahmed - Could not jump to today
+--- Extracting messages for +971 55 567 4565 ---
++971 55 567 4565 - Could not jump to today
+--- Extracting messages for Jamie ---
+Jamie - Could not jump to today
+--- Extracting messages for Collin Brown ---
+Collin Brown - Could not jump to today
+--- Extracting messages for Billy klein ---
+Billy klein - Could not jump to today
+--- Extracting messages for +1 (240) 731-5766 ---
++1 (240) 731-5766 - Could not jump to today
+--- Extracting messages for Imadeldin Ahmed ---
+Imadeldin Ahmed - Could not jump to today
+--- Extracting messages for +971 55 567 4565 ---
++971 55 567 4565 - Could not jump to today
+--- Extracting messages for Jamie ---
+Jamie - Could not jump to today
+--- Extracting messages for Collin Brown ---
+Collin Brown - Could not jump to today
+--- Extracting messages for Billy klein ---
+Billy klein - Cancel search button failed: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183e5f15]
+	(No symbol) [0x0x7ff71840abf4]
+	(No symbol) [0x0x7ff71847fa85]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Billy klein - Could not jump to today
+Billy klein - Failed to extract messages: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +1 (240) 731-5766 ---
++1 (240) 731-5766 - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
++1 (240) 731-5766 - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Imadeldin Ahmed ---
+Imadeldin Ahmed - Search failed on attempt 1: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Imadeldin Ahmed - Search failed on attempt 2: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9c1c]
+	(No symbol) [0x0x7ff71844055f]
+	(No symbol) [0x0x7ff718478332]
+	(No symbol) [0x0x7ff718472e53]
+	(No symbol) [0x0x7ff718471f19]
+	(No symbol) [0x0x7ff7183c4b05]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	(No symbol) [0x0x7ff7183c3b00]
+	GetHandleVerifier [0x0x7ff718a35f38+4201496]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +971 55 567 4565 ---
++971 55 567 4565 - Could not jump to today
+--- Extracting messages for Jamie ---
+Jamie - Could not jump to today
+Jamie - Failed to extract messages: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183d2191]
+	(No symbol) [0x0x7ff71847f83e]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Collin Brown ---
+Collin Brown - Search failed on attempt 1: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183d2191]
+	(No symbol) [0x0x7ff71847f83e]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Collin Brown - Search failed on attempt 2: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183d2191]
+	(No symbol) [0x0x7ff71847f83e]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Billy klein ---
+Billy klein - Search failed on attempt 1: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183d2191]
+	(No symbol) [0x0x7ff71847f83e]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Billy klein - Search failed on attempt 2: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183d2191]
+	(No symbol) [0x0x7ff71847f83e]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +1 (240) 731-5766 ---
++1 (240) 731-5766 - Search failed on attempt 1: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183d2191]
+	(No symbol) [0x0x7ff71847f83e]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
++1 (240) 731-5766 - Search failed on attempt 2: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183d2191]
+	(No symbol) [0x0x7ff71847f83e]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for Imadeldin Ahmed ---
+Imadeldin Ahmed - Search failed on attempt 1: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183d2191]
+	(No symbol) [0x0x7ff71847f83e]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+Imadeldin Ahmed - Search failed on attempt 2: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff718646f95+76917]
+	GetHandleVerifier [0x0x7ff718646ff0+77008]
+	(No symbol) [0x0x7ff7183f9dea]
+	(No symbol) [0x0x7ff7183d2191]
+	(No symbol) [0x0x7ff71847f83e]
+	(No symbol) [0x0x7ff71849ff72]
+	(No symbol) [0x0x7ff718478243]
+	(No symbol) [0x0x7ff718441431]
+	(No symbol) [0x0x7ff7184421c3]
+	GetHandleVerifier [0x0x7ff71891d2cd+3051437]
+	GetHandleVerifier [0x0x7ff718917923+3028483]
+	GetHandleVerifier [0x0x7ff7189358bd+3151261]
+	GetHandleVerifier [0x0x7ff71866185e+185662]
+	GetHandleVerifier [0x0x7ff71866971f+218111]
+	GetHandleVerifier [0x0x7ff71864fb14+112628]
+	GetHandleVerifier [0x0x7ff71864fcc9+113065]
+	GetHandleVerifier [0x0x7ff718636c98+10616]
+	BaseThreadInitThunk [0x0x7ffd59327374+20]
+	RtlUserThreadStart [0x0x7ffd59c5cc91+33]
+
+--- Extracting messages for +971 55 567 4565 ---
+--- Extracting messages for Jamie ---
+--- Extracting messages for Collin Brown ---
+--- Extracting messages for Billy klein ---
+--- Extracting messages for +1 (240) 731-5766 ---
+--- Extracting messages for Imadeldin Ahmed ---
+--- Extracting messages for +971 55 567 4565 ---
++971 55 567 4565 - Could not jump to today
+--- Extracting messages for Jamie ---
+Jamie - Could not jump to today
+--- Extracting messages for Collin Brown ---
+Collin Brown - Could not jump to today
+--- Extracting messages for Billy klein ---
+Billy klein - Could not jump to today
+--- Extracting messages for +1 (240) 731-5766 ---
++1 (240) 731-5766 - Could not jump to today
+--- Extracting messages for Imadeldin Ahmed ---
+Imadeldin Ahmed - Could not jump to today
